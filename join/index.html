@@ -1,9 +1,10 @@
 <!doctype html>
 <!--
   트립캡슐 초대 페이지 (출시 결정 D3). 공유 문구의 링크 `/join/?code=XXXXXXXX` 가 여기로 온다.
-  앱 설치 → 로그인 → 초대 코드 입력 순서를 안내하고, 코드를 복사하게 한다.
+  앱이 깔려 있으면 운영체제가 이 주소를 앱으로 연다 (.well-known/ 확인 파일, 사용자 결정 2026-12-07).
+  깔려 있지 않으면 이 페이지가 보인다: 기기에 맞는 스토어 버튼을 보이고(Android → Google Play,
+  iPhone · iPad → App Store, 그 밖 → 둘 다), 버튼을 누르면 코드를 먼저 복사한 뒤 스토어로 간다.
   외부 스크립트 · 글꼴 · 추적 코드 없음. 코드는 영숫자 8자만 받아 textContent 로만 넣는다.
-  출시 뒤 STORE 의 두 주소를 채운다 (비어 있으면 "곧 출시" 로 보인다).
 -->
 <html lang="ko">
 <head>
@@ -44,7 +45,7 @@
     display: block; text-align: center; padding: 13px; border-radius: 14px; font-weight: 700;
     color: var(--ink); background: var(--bg); text-decoration: none;
   }
-  a.store[aria-disabled="true"] { color: var(--sub); pointer-events: none; }
+  a.store[hidden] { display: none; }
   ol { padding-left: 20px; margin: 20px 0 0; color: var(--ink); }
   ol li { margin: 6px 0; }
   .hint { color: var(--sub); font-size: 14px; margin-top: 16px; }
@@ -67,7 +68,7 @@
     </div>
     <ol>
       <li data-i18n="step1">앱을 설치하고 로그인해요</li>
-      <li data-i18n="step2">여행 목록의 + 버튼에서 "초대 코드로 참여"를 눌러요</li>
+      <li data-i18n="step2">이 링크를 다시 열거나, 여행 목록의 + 버튼에서 "초대 코드로 참여"를 눌러요</li>
       <li data-i18n="step3">위 코드를 넣으면 일행의 사진과 지출을 함께 볼 수 있어요</li>
     </ol>
     <p class="hint" data-i18n="hint">일행이 올린 사진 · 지출 · 장소가 하나의 타임라인으로 남아요.</p>
@@ -75,42 +76,45 @@
 </main>
 <script>
   "use strict";
-  // 출시 뒤 채운다. 비어 있으면 버튼을 "곧 출시" 로 보인다.
-  var STORE = { ios: "", android: "" };
+  // 앱 공유 문구의 스토어 주소와 같다 (lib/trip_settings/invite_link.dart).
+  var STORE = {
+    ios: "https://apps.apple.com/app/id6841861636",
+    android: "https://play.google.com/store/apps/details?id=com.existence.tripcapsule"
+  };
 
   var TEXT = {
     ko: {
       app: "트립캡슐", title: "여행에 초대받았어요", codeLabel: "초대 코드", copy: "코드 복사",
-      copied: "복사했어요", ios: "App Store 에서 받기", android: "Google Play 에서 받기", soon: "곧 출시",
+      copied: "복사했어요", ios: "App Store 에서 받기", android: "Google Play 에서 받기",
       step1: "앱을 설치하고 로그인해요",
-      step2: "여행 목록의 + 버튼에서 \"초대 코드로 참여\"를 눌러요",
+      step2: "이 링크를 다시 열거나, 여행 목록의 + 버튼에서 \"초대 코드로 참여\"를 눌러요",
       step3: "위 코드를 넣으면 일행의 사진과 지출을 함께 볼 수 있어요",
       hint: "일행이 올린 사진 · 지출 · 장소가 하나의 타임라인으로 남아요.",
       noCode: "초대 코드가 없어요. 받은 링크를 다시 열어 주세요.", docTitle: "트립캡슐 초대"
     },
     en: {
       app: "TripCapsule", title: "You're invited to a trip", codeLabel: "Invite code", copy: "Copy code",
-      copied: "Copied", ios: "Get it on the App Store", android: "Get it on Google Play", soon: "Coming soon",
+      copied: "Copied", ios: "Get it on the App Store", android: "Get it on Google Play",
       step1: "Install the app and sign in",
-      step2: "Tap + on the trip list, then \"Join with invite code\"",
+      step2: "Open this link again, or tap + on the trip list, then \"Join with invite code\"",
       step3: "Enter the code above to see your group's photos and expenses together",
       hint: "Everyone's photos, expenses and places stay together on one timeline.",
       noCode: "No invite code found. Please open the link you received again.", docTitle: "TripCapsule invite"
     },
     ja: {
       app: "TripCapsule", title: "旅行に招待されました", codeLabel: "招待コード", copy: "コードをコピー",
-      copied: "コピーしました", ios: "App Store で入手", android: "Google Play で入手", soon: "近日公開",
+      copied: "コピーしました", ios: "App Store で入手", android: "Google Play で入手",
       step1: "アプリをインストールしてログインします",
-      step2: "旅行一覧の + ボタンから「招待コードで参加」をタップします",
+      step2: "このリンクをもう一度開くか、旅行一覧の + ボタンから「招待コードで参加」をタップします",
       step3: "上のコードを入力すると、同行者の写真と支出を一緒に見られます",
       hint: "みんなの写真・支出・場所がひとつのタイムラインに残ります。",
       noCode: "招待コードがありません。受け取ったリンクをもう一度開いてください。", docTitle: "TripCapsule 招待"
     },
     zh: {
       app: "TripCapsule", title: "你受邀加入一趟旅行", codeLabel: "邀請碼", copy: "複製邀請碼",
-      copied: "已複製", ios: "從 App Store 下載", android: "從 Google Play 下載", soon: "即將推出",
+      copied: "已複製", ios: "從 App Store 下載", android: "從 Google Play 下載",
       step1: "安裝 App 並登入",
-      step2: "在旅行列表點選 + 按鈕，再點「用邀請碼加入」",
+      step2: "再次開啟這個連結，或在旅行列表點選 + 按鈕，再點「用邀請碼加入」",
       step3: "輸入上方邀請碼，即可一起查看同行者的照片與支出",
       hint: "大家的照片、支出與地點都會留在同一條時間軸上。",
       noCode: "找不到邀請碼。請重新開啟收到的連結。", docTitle: "TripCapsule 邀請"
@@ -143,22 +147,36 @@
     copyEl.hidden = true;
   }
 
-  copyEl.addEventListener("click", function () {
-    var done = function () { copyEl.textContent = t.copied; };
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(code).then(done, function () {});
-    }
-  });
+  // 코드를 복사한다. 끝나면(실패해도) then 을 부른다. 복사가 멈춰도 1초 뒤에는 넘어간다.
+  function copyCode(then) {
+    var called = false;
+    var next = function () { if (!called) { called = true; if (then) then(); } };
+    if (!valid || !navigator.clipboard || !navigator.clipboard.writeText) { next(); return; }
+    navigator.clipboard.writeText(code).then(function () {
+      copyEl.textContent = t.copied;
+      next();
+    }, next);
+    setTimeout(next, 1000);
+  }
+
+  copyEl.addEventListener("click", function () { copyCode(); });
+
+  // 기기: Android → Google Play, iPhone · iPad(데스크톱 모드 iPad 포함) → App Store, 그 밖 → 둘 다.
+  var ua = navigator.userAgent || "";
+  var os = /Android/i.test(ua) ? "android"
+    : /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1) ? "ios"
+    : "";
 
   ["ios", "android"].forEach(function (k) {
     var el = document.getElementById(k);
-    if (STORE[k]) {
-      el.href = STORE[k];
-      el.rel = "noopener";
-    } else {
-      el.textContent = t[k] + " · " + t.soon;
-      el.setAttribute("aria-disabled", "true");
-    }
+    el.href = STORE[k];
+    el.rel = "noopener";
+    if (os && os !== k) el.hidden = true;
+    // 설치 뒤 붙여넣기로 넣을 수 있게 코드를 먼저 복사하고 스토어로 간다.
+    el.addEventListener("click", function (e) {
+      e.preventDefault();
+      copyCode(function () { location.href = STORE[k]; });
+    });
   });
 </script>
 </body>
