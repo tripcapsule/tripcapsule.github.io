@@ -46,6 +46,7 @@ Developer: TripCapsule</p>
 <li>Your profile (display name and other account data) and sign-in link</li>
 <li>Trips that only you were in, with their photos and expenses</li>
 <li>All photos you uploaded (photo files are removed from storage, usually within 24 hours)</li>
+<li>All video clips you uploaded (video and thumbnail files are removed from storage, usually within 24 hours)</li>
 <li>Trip docs you uploaded (PDF and photo files)</li>
 <li>Your private expenses</li>
 <li>Usage and error data</li>
@@ -67,6 +68,7 @@ Developer: TripCapsule</p>
 <tr><td>Ad reward records</td><td>The parts that identify you are deleted.</td><td>Deleted with the trip</td></tr>
 <tr><td>App error and crash reports (Sentry)</td><td>Collected without linking to your account, so they cannot be deleted together with it. They contain no names, emails, photos or locations.</td><td>Deleted within 90 days of collection</td></tr>
 <tr><td>Other members' location verification records</td><td>If you could see another member's photo location, your name as it was at the time stays in that member's records as a recipient. It is not removed when you delete your account.</td><td>6 months from the record date</td></tr>
+<tr><td>Database backups (encrypted)</td><td>Weekly disaster-recovery backups made before you deleted your account still contain the deleted information. Only the operator can decrypt them, and they are used for nothing other than recovery. Photo, video and document files are not included in backups.</td><td>28 days from the backup date (at most 28 days from your deletion)</td></tr>
 <tr><td>Report handling records</td><td>Remain even if the reported photo or account is deleted.</td><td>One year after the operator handles them</td></tr>
 </tbody>
 </table></div>

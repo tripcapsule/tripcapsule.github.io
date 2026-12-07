@@ -118,11 +118,20 @@
       step3: "輸入上方邀請碼，即可一起查看同行者的照片與支出",
       hint: "大家的照片、支出與地點都會留在同一條時間軸上。",
       noCode: "找不到邀請碼。請重新開啟收到的連結。", docTitle: "TripCapsule 邀請"
+    },
+    es: {
+      app: "TripCapsule", title: "Te invitaron a un viaje", codeLabel: "Código de invitación", copy: "Copiar código",
+      copied: "Copiado", ios: "Descárgala en App Store", android: "Descárgala en Google Play",
+      step1: "Instala la app e inicia sesión",
+      step2: "Abre este enlace de nuevo, o toca + en la lista de viajes y luego \"Unirme con un código de invitación\"",
+      step3: "Ingresa el código de arriba para ver juntos las fotos y los gastos del grupo",
+      hint: "Las fotos, los gastos y los lugares de todos quedan en una sola línea de tiempo.",
+      noCode: "No se encontró el código de invitación. Abre de nuevo el enlace que recibiste.", docTitle: "Invitación a TripCapsule"
     }
   };
-  // 언어: 한국어 · 일본어 · 중국어(번체로 보인다) · 그 밖은 영어.
+  // 언어: 한국어 · 일본어 · 중국어(번체로 보인다) · 스페인어 · 그 밖은 영어.
   var nav = (navigator.language || "ko").toLowerCase();
-  var lang = nav.indexOf("ko") === 0 ? "ko" : nav.indexOf("ja") === 0 ? "ja" : nav.indexOf("zh") === 0 ? "zh" : "en";
+  var lang = nav.indexOf("ko") === 0 ? "ko" : nav.indexOf("ja") === 0 ? "ja" : nav.indexOf("zh") === 0 ? "zh" : nav.indexOf("es") === 0 ? "es" : "en";
   var t = TEXT[lang];
   document.documentElement.lang = lang === "zh" ? "zh-Hant" : lang;
   document.title = t.docTitle;
