@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.existence.tripcapsule",
+      "sha256_cert_fingerprints": [
+        "0B:61:D5:8A:80:FB:C0:CE:F3:EF:69:DA:86:0B:FF:0F:81:99:BC:60:44:6C:1F:54:AE:E2:B8:07:A4:E0:7F:E9",
+        "79:87:86:B9:EB:5D:6A:81:85:78:EA:4D:D2:F7:34:5A:43:1B:F4:8E:72:F5:A2:2D:3F:32:0B:9F:28:E0:9A:F1"
+      ]
+    }
+  }
+]

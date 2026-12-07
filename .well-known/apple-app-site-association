@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["X755F5KC2U.com.existence.tripcapsule"],
+        "components": [
+          { "/": "/join/*", "comment": "초대 링크" }
+        ]
+      }
+    ]
+  }
+}
