@@ -1,0 +1,165 @@
+<!doctype html>
+<!--
+  트립캡슐 초대 페이지 (출시 결정 D3). 공유 문구의 링크 `/join/?code=XXXXXXXX` 가 여기로 온다.
+  앱 설치 → 로그인 → 초대 코드 입력 순서를 안내하고, 코드를 복사하게 한다.
+  외부 스크립트 · 글꼴 · 추적 코드 없음. 코드는 영숫자 8자만 받아 textContent 로만 넣는다.
+  출시 뒤 STORE 의 두 주소를 채운다 (비어 있으면 "곧 출시" 로 보인다).
+-->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>트립캡슐 초대</title>
+<style>
+  :root {
+    --brand-start: #0284C7; --accent: #2563EB; --brand-end: #4F46E5;
+    --warm: #C2410C; --warm-deep: #9A3412;
+    --ink: #111418; --sub: #6B7280; --line: #EEF0F3; --bg: #F4F6FB; --card: #FFFFFF;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+    line-height: 1.5;
+  }
+  header {
+    background: linear-gradient(90deg, var(--brand-start), var(--accent), var(--brand-end));
+    color: #fff; padding: 40px 20px 72px;
+  }
+  header .app { font-weight: 700; opacity: 0.95; }
+  header h1 { margin: 8px 0 0; font-size: 26px; line-height: 1.3; }
+  main { max-width: 480px; margin: -48px auto 40px; padding: 0 16px; }
+  .card { background: var(--card); border-radius: 20px; padding: 24px 20px; box-shadow: 0 8px 24px rgba(17,20,24,0.08); }
+  .label { color: var(--sub); font-size: 14px; margin: 0; }
+  .code { font-size: 34px; font-weight: 800; letter-spacing: 4px; margin: 6px 0 16px; font-variant-numeric: tabular-nums; }
+  button.copy {
+    width: 100%; border: 0; border-radius: 14px; padding: 14px; font-size: 16px; font-weight: 700;
+    color: #fff; background: linear-gradient(135deg, var(--warm), var(--warm-deep)); cursor: pointer;
+  }
+  button.copy:focus-visible, a.store:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .stores { display: grid; gap: 10px; margin-top: 12px; }
+  a.store {
+    display: block; text-align: center; padding: 13px; border-radius: 14px; font-weight: 700;
+    color: var(--ink); background: var(--bg); text-decoration: none;
+  }
+  a.store[aria-disabled="true"] { color: var(--sub); pointer-events: none; }
+  ol { padding-left: 20px; margin: 20px 0 0; color: var(--ink); }
+  ol li { margin: 6px 0; }
+  .hint { color: var(--sub); font-size: 14px; margin-top: 16px; }
+  .missing { color: var(--sub); }
+</style>
+</head>
+<body>
+<header>
+  <div class="app" data-i18n="app">트립캡슐</div>
+  <h1 data-i18n="title">여행에 초대받았어요</h1>
+</header>
+<main>
+  <section class="card">
+    <p class="label" data-i18n="codeLabel">초대 코드</p>
+    <p class="code" id="code" aria-live="polite">—</p>
+    <button class="copy" id="copy" type="button" data-i18n="copy">코드 복사</button>
+    <div class="stores">
+      <a class="store" id="ios" data-i18n="ios">App Store 에서 받기</a>
+      <a class="store" id="android" data-i18n="android">Google Play 에서 받기</a>
+    </div>
+    <ol>
+      <li data-i18n="step1">앱을 설치하고 로그인해요</li>
+      <li data-i18n="step2">여행 목록의 + 버튼에서 "초대 코드로 참여"를 눌러요</li>
+      <li data-i18n="step3">위 코드를 넣으면 일행의 사진과 지출을 함께 볼 수 있어요</li>
+    </ol>
+    <p class="hint" data-i18n="hint">일행이 올린 사진 · 지출 · 장소가 하나의 타임라인으로 남아요.</p>
+  </section>
+</main>
+<script>
+  "use strict";
+  // 출시 뒤 채운다. 비어 있으면 버튼을 "곧 출시" 로 보인다.
+  var STORE = { ios: "", android: "" };
+
+  var TEXT = {
+    ko: {
+      app: "트립캡슐", title: "여행에 초대받았어요", codeLabel: "초대 코드", copy: "코드 복사",
+      copied: "복사했어요", ios: "App Store 에서 받기", android: "Google Play 에서 받기", soon: "곧 출시",
+      step1: "앱을 설치하고 로그인해요",
+      step2: "여행 목록의 + 버튼에서 \"초대 코드로 참여\"를 눌러요",
+      step3: "위 코드를 넣으면 일행의 사진과 지출을 함께 볼 수 있어요",
+      hint: "일행이 올린 사진 · 지출 · 장소가 하나의 타임라인으로 남아요.",
+      noCode: "초대 코드가 없어요. 받은 링크를 다시 열어 주세요.", docTitle: "트립캡슐 초대"
+    },
+    en: {
+      app: "TripCapsule", title: "You're invited to a trip", codeLabel: "Invite code", copy: "Copy code",
+      copied: "Copied", ios: "Get it on the App Store", android: "Get it on Google Play", soon: "Coming soon",
+      step1: "Install the app and sign in",
+      step2: "Tap + on the trip list, then \"Join with invite code\"",
+      step3: "Enter the code above to see your group's photos and expenses together",
+      hint: "Everyone's photos, expenses and places stay together on one timeline.",
+      noCode: "No invite code found. Please open the link you received again.", docTitle: "TripCapsule invite"
+    },
+    ja: {
+      app: "TripCapsule", title: "旅行に招待されました", codeLabel: "招待コード", copy: "コードをコピー",
+      copied: "コピーしました", ios: "App Store で入手", android: "Google Play で入手", soon: "近日公開",
+      step1: "アプリをインストールしてログインします",
+      step2: "旅行一覧の + ボタンから「招待コードで参加」をタップします",
+      step3: "上のコードを入力すると、同行者の写真と支出を一緒に見られます",
+      hint: "みんなの写真・支出・場所がひとつのタイムラインに残ります。",
+      noCode: "招待コードがありません。受け取ったリンクをもう一度開いてください。", docTitle: "TripCapsule 招待"
+    },
+    zh: {
+      app: "TripCapsule", title: "你受邀加入一趟旅行", codeLabel: "邀請碼", copy: "複製邀請碼",
+      copied: "已複製", ios: "從 App Store 下載", android: "從 Google Play 下載", soon: "即將推出",
+      step1: "安裝 App 並登入",
+      step2: "在旅行列表點選 + 按鈕，再點「用邀請碼加入」",
+      step3: "輸入上方邀請碼，即可一起查看同行者的照片與支出",
+      hint: "大家的照片、支出與地點都會留在同一條時間軸上。",
+      noCode: "找不到邀請碼。請重新開啟收到的連結。", docTitle: "TripCapsule 邀請"
+    }
+  };
+  // 언어: 한국어 · 일본어 · 중국어(번체로 보인다) · 그 밖은 영어.
+  var nav = (navigator.language || "ko").toLowerCase();
+  var lang = nav.indexOf("ko") === 0 ? "ko" : nav.indexOf("ja") === 0 ? "ja" : nav.indexOf("zh") === 0 ? "zh" : "en";
+  var t = TEXT[lang];
+  document.documentElement.lang = lang === "zh" ? "zh-Hant" : lang;
+  document.title = t.docTitle;
+  Array.prototype.forEach.call(document.querySelectorAll("[data-i18n]"), function (el) {
+    var key = el.getAttribute("data-i18n");
+    if (t[key]) el.textContent = t[key];
+  });
+
+  // 영숫자만 대문자로 8자. 그 밖의 값은 보이지 않는다.
+  var raw = new URLSearchParams(location.search).get("code") || "";
+  var code = raw.toUpperCase().replace(/[^A-Z0-9]/g, "");
+  var valid = code.length === 8;
+  var codeEl = document.getElementById("code");
+  var copyEl = document.getElementById("copy");
+  if (valid) {
+    codeEl.textContent = code.slice(0, 4) + "-" + code.slice(4);
+  } else {
+    codeEl.textContent = t.noCode;
+    codeEl.className = "code missing";
+    codeEl.style.fontSize = "16px";
+    codeEl.style.letterSpacing = "0";
+    copyEl.hidden = true;
+  }
+
+  copyEl.addEventListener("click", function () {
+    var done = function () { copyEl.textContent = t.copied; };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(code).then(done, function () {});
+    }
+  });
+
+  ["ios", "android"].forEach(function (k) {
+    var el = document.getElementById(k);
+    if (STORE[k]) {
+      el.href = STORE[k];
+      el.rel = "noopener";
+    } else {
+      el.textContent = t[k] + " · " + t.soon;
+      el.setAttribute("aria-disabled", "true");
+    }
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!doctype html>
+<!--
+  트립캡슐 계정 삭제 안내 (Google Play 계정 삭제 URL 요건).
+  요건 출처: https://support.google.com/googleplay/android-developer/answer/13327111
+  앱 안 화면 문구는 lib/l10n/app_ko.arb(settingsTitle · settingsAccount · deleteAccount · deleteAccountTitle ·
+  deleteAccountBody · deleteAccountShared · deleteAccountConfirm), 삭제 범위는 처리방침 §3 과
+  supabase/migrations/20261201001200_audit_server_fixes.sql 의 delete_account() 를 따른다.
+  둘 중 하나가 바뀌면 이 페이지도 같이 고친다.
+-->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>트립캡슐 계정 삭제</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="bar"><a class="brand" href="../">TripCapsule · 트립캡슐</a></header>
+<main class="doc">
+<nav class="langs" aria-label="Language"><span aria-current="page">한국어</span> · <a href="en.html" hreflang="en">English</a></nav>
+
+<h1>트립캡슐 계정 삭제</h1>
+<p>앱 이름: 트립캡슐 (TripCapsule)<br>
+개발자: 트립캡슐</p>
+
+<h2 id="in-app">앱에서 삭제하기</h2>
+<ol>
+<li>트립캡슐 앱을 열고 로그인합니다.</li>
+<li>여행 목록 화면 오른쪽 위의 톱니바퀴 버튼(<strong>설정</strong>)을 누릅니다.</li>
+<li><strong>계정</strong> 묶음에서 <strong>계정 삭제</strong>를 누릅니다.</li>
+<li>"<strong>계정을 삭제할까요?</strong>" 창의 안내를 확인하고 <strong>삭제</strong>를 누릅니다.</li>
+</ol>
+<p>Apple 로 가입한 계정은 삭제 전에 Apple 로그인 확인 창이 한 번 더 뜹니다. 삭제는 바로 진행되며 되돌릴 수 없습니다. 여행 패스는 1회 결제 상품이라 따로 해지할 구독이 없습니다.</p>
+
+<h2 id="by-email">앱을 쓸 수 없을 때 — 이메일로 요청하기</h2>
+<p>앱을 지웠거나 로그인할 수 없으면 아래 주소로 삭제를 요청할 수 있습니다.</p>
+<div class="note">
+<p><a href="mailto:existence.developer@gmail.com?subject=%5BTripCapsule%5D%20%EA%B3%84%EC%A0%95%20%EC%82%AD%EC%A0%9C%20%EC%9A%94%EC%B2%AD">existence.developer@gmail.com</a></p>
+</div>
+<ul>
+<li>메일 제목에 <strong>[TripCapsule]</strong> 을 붙여 주세요.</li>
+<li>가입할 때 쓴 로그인 방식(Google · Apple · 카카오 · LINE)과 그 계정의 이메일 또는 앱에서 쓰던 표시 이름을 적어 주세요. 본인 계정인지 확인하는 데만 씁니다.</li>
+<li>처리 결과는 지체 없이(보통 10일 안에) 알립니다.</li>
+</ul>
+
+<h2 id="deleted">삭제되는 데이터</h2>
+<ul>
+<li>프로필(표시 이름 등 계정 정보)과 로그인 연결</li>
+<li>나만 멤버인 여행과 그 여행의 사진 · 지출</li>
+<li>내가 올린 모든 사진 (사진 파일은 저장소에서 보통 24시간 안에 지움)</li>
+<li>내가 올린 여행 자료 (PDF · 사진 파일)</li>
+<li>"나만 보기" 지출</li>
+<li>이용 기록 · 오류 정보</li>
+<li>예전에 나간 여행에 남아 있던 내 여행 안 이름</li>
+<li>차단 기록 · 위치 이용 동의 기록</li>
+<li>위치정보 이용 · 제공사실 확인자료 (촬영 위치를 저장하고 여행 멤버에게 보이게 된 기록)</li>
+<li>위치 제공 알림 기록 · 위치 제공 내역 열람 기록</li>
+<li>내가 기록한 지출의 지출 위치 (함께 나눈 지출 자체는 아래처럼 남은 멤버의 정산 기록으로 남습니다)</li>
+</ul>
+
+<h2 id="kept">남는 데이터와 보관 기간</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>데이터</th><th>남는 방식</th><th>기간</th></tr></thead>
+<tbody>
+<tr><td>다른 멤버가 있는 여행</td><td>여행은 남고 내 이름은 "탈퇴한 멤버"로 바뀝니다. 내가 관리하던 여행의 관리 권한은 가장 먼저 참여한 멤버에게 넘어갑니다.</td><td>여행이 남아 있는 동안</td></tr>
+<tr><td>함께 나눈 지출</td><td>남은 멤버의 정산 기록으로 남습니다.</td><td>지출 · 여행이 남아 있는 동안</td></tr>
+<tr><td>내가 산 여행 패스</td><td>그 여행에 그대로 남습니다.</td><td>여행이 남아 있는 동안</td></tr>
+<tr><td>구매 기록 (거래 번호 · 상품 · 시각 · 환불 여부만)</td><td>「전자상거래 등에서의 소비자보호에 관한 법률」 시행령 제6조에 따라 보관하며 다른 목적으로 쓰지 않습니다.</td><td>계약 · 청약철회 · 대금 결제 기록 5년, 소비자 불만 · 분쟁 처리 기록 3년</td></tr>
+<tr><td>광고 보상 기록</td><td>나를 알아볼 수 있는 부분을 지웁니다.</td><td>여행이 지워질 때 함께 삭제</td></tr>
+<tr><td>앱 오류 · 비정상 종료 기록 (Sentry)</td><td>계정과 연결하지 않고 모으므로 계정 삭제와 함께 지울 수 없습니다. 이름 · 이메일 · 사진 · 위치는 담지 않습니다.</td><td>수집한 날부터 90일 안에 삭제</td></tr>
+<tr><td>다른 멤버의 위치정보 확인자료</td><td>다른 멤버의 사진 위치를 볼 수 있었던 경우, 그 멤버 쪽 확인자료에 받는 사람으로 제공 시점의 내 이름이 남습니다. 내 계정을 삭제해도 지워지지 않습니다.</td><td>기록한 날부터 6개월</td></tr>
+<tr><td>신고 처리 기록</td><td>신고한 사진이나 계정이 지워져도 처리 기록은 남습니다.</td><td>운영자가 처리한 날부터 1년</td></tr>
+</tbody>
+</table></div>
+<p class="muted">자세한 내용은 <a href="../privacy/ko.html#sec-3">개인정보처리방침 3. 보관 기간과 파기</a>에 있습니다. 계정 삭제 없이 사진 · 지출 · 여행만 지우려면 앱에서 각 항목을 지우면 됩니다.</p>
+</main>
+</body>
+</html>
