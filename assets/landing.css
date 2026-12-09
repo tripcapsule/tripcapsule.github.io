@@ -48,7 +48,7 @@
   background: var(--notice-bg); color: var(--notice-ink);
   border-radius: 12px; padding: 12px 14px; margin: 0 0 16px; font-size: 14px;
 }
-.lp-notice p { margin: 0; }
+.lp-notice p { margin: 0; text-wrap: balance; }
 .lp-notice p + p { margin-top: 4px; }
 
 /* 코드 상자 */
@@ -84,7 +84,7 @@
   font: inherit; font-size: 17px; font-weight: 700; line-height: 1.35; cursor: pointer;
 }
 .lp-primary:active { filter: brightness(0.92); }
-.lp-sub { margin: 8px 0 0; text-align: center; font-size: 14px; color: var(--sub); }
+.lp-sub { margin: 8px 0 0; text-align: center; font-size: 14px; color: var(--sub); text-wrap: balance; }
 .lp-alt { margin: 12px 0 0; text-align: center; font-size: 15px; }
 .lp-alt a, .lp-textbtn {
   display: inline-block; min-height: 24px; padding: 2px 4px;
