@@ -1,0 +1,97 @@
+<!doctype html>
+<!--
+  트립캡슐 초대 페이지 (es 미리보기). 이 파일은 site/join/build_join.py 가 만든다. 직접 고치지 말고 생성기를 고친다.
+  공유 문구의 링크가 여기로 온다. 앱이 깔려 있으면 운영체제가 이 주소를 앱으로 연다 (.well-known/ 의 /join/*).
+  본문 · 스크립트는 join.js, 스타일은 ../style.css + assets/landing.css 를 같이 쓴다. 외부 스크립트 · 글꼴 · 추적 코드 없음.
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0277B6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1116" media="(prefers-color-scheme: dark)">
+<title>Te invitaron a un viaje</title>
+<meta name="description" content="Un álbum compartido para las fotos y los gastos del grupo. Toca para unirte.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TripCapsule">
+<meta property="og:title" content="Te invitaron a un viaje">
+<meta property="og:description" content="Un álbum compartido para las fotos y los gastos del grupo. Toca para unirte.">
+<meta property="og:url" content="https://tripcapsule.github.io/join/es/">
+<meta property="og:locale" content="es_MX">
+<meta property="og:image" content="https://tripcapsule.github.io/assets/og.png?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ícono de la app TripCapsule con tarjetas de fotos de viaje">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6841861636">
+<script>
+  // Smart App Banner 에 초대 주소를 넘긴다 (스토어 공개 뒤에만 뜬다. 스크립트로 바꾼 값을 Safari 가 읽는지는 미검증, 05 §2.3).
+  (function () {
+    var c = (new URLSearchParams(location.search).get("code") || "").toUpperCase().replace(/[\s-]/g, "");
+    if (!/^[A-HJ-NP-Z2-9]{8}$/.test(c)) return;
+    var m = document.querySelector('meta[name="apple-itunes-app"]');
+    if (m) m.setAttribute("content", "app-id=6841861636, app-argument=https://tripcapsule.github.io/join/?code=" + c);
+  })();
+</script>
+<link rel="icon" href="../../assets/icon-180.png">
+<link rel="apple-touch-icon" href="../../assets/icon-180.png">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../assets/landing.css">
+</head>
+<body>
+<header class="lp-head">
+  <div class="lp-head-inner">
+    <div class="lp-id">
+      <img class="lp-icon" src="../../assets/icon-180.png" alt="" width="56" height="56">
+      <div>
+        <p class="lp-app" data-t="app">TripCapsule</p>
+        <h1 data-t="title">Te invitaron a un viaje</h1>
+      </div>
+    </div>
+    <p class="lp-intro" data-t="intro"></p>
+  </div>
+</header>
+<main class="lp-main">
+  <section class="lp-card">
+    <div class="lp-notice" id="notice" hidden>
+      <p data-t="inApp"></p>
+      <p id="help" hidden></p>
+    </div>
+    <div class="lp-codebox" id="codebox" hidden>
+      <div>
+        <p class="lp-label" data-t="codeLabel"></p>
+        <p class="lp-code" id="code"></p>
+      </div>
+      <button class="lp-copy" id="copy" type="button" data-t="copy"></button>
+    </div>
+    <p class="lp-missing" id="missing" hidden></p>
+    <p class="lp-error" id="copy-error" data-t="copyFailed" hidden></p>
+    <p class="sr-only" id="status" role="status" aria-live="polite"></p>
+    <a class="lp-primary" id="primary" hidden></a>
+    <p class="lp-sub" id="primary-sub" hidden></p>
+    <p class="lp-sub" id="desktop" hidden></p>
+    <p class="lp-alt" id="alt" hidden><a id="alt-link" rel="noopener"></a></p>
+    <hr class="lp-divider">
+    <p class="lp-badges-title" data-t="storesTitle"></p>
+    <div class="lp-badges" id="badges"></div>
+    <ol class="lp-steps" id="steps"></ol>
+  </section>
+  <noscript>
+    <section class="lp-card">
+      <p><a href="https://apps.apple.com/app/id6841861636">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.existence.tripcapsule&amp;referrer=utm_source%3Dinvite">Google Play</a></p>
+    </section>
+  </noscript>
+</main>
+<footer class="lp-foot">
+  <nav class="lp-langs" id="langs" aria-label="Language"></nav>
+  <p><a id="home" href="../../" data-t="home"></a> · <a id="privacy" href="../../privacy/" data-t="privacy"></a></p>
+  <p class="lp-tm" lang="en">Apple and the Apple logo are trademarks of Apple Inc. App Store is a service mark of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.</p>
+  <p class="lp-ua" id="ua" hidden></p>
+</footer>
+<script src="../../assets/landing.js"></script>
+<script src="../join.js"></script>
+</body>
+</html>

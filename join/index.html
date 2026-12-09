@@ -1,192 +1,97 @@
 <!doctype html>
 <!--
-  트립캡슐 초대 페이지 (출시 결정 D3). 공유 문구의 링크 `/join/?code=XXXXXXXX` 가 여기로 온다.
-  앱이 깔려 있으면 운영체제가 이 주소를 앱으로 연다 (.well-known/ 확인 파일, 사용자 결정 2026-12-07).
-  깔려 있지 않으면 이 페이지가 보인다: 기기에 맞는 스토어 버튼을 보이고(Android → Google Play,
-  iPhone · iPad → App Store, 그 밖 → 둘 다), 버튼을 누르면 코드를 먼저 복사한 뒤 스토어로 간다.
-  외부 스크립트 · 글꼴 · 추적 코드 없음. 코드는 영숫자 8자만 받아 textContent 로만 넣는다.
+  트립캡슐 초대 페이지 (언어 없는 옛 링크 /join/?code=, 영어 미리보기). 이 파일은 site/join/build_join.py 가 만든다. 직접 고치지 말고 생성기를 고친다.
+  공유 문구의 링크가 여기로 온다. 앱이 깔려 있으면 운영체제가 이 주소를 앱으로 연다 (.well-known/ 의 /join/*).
+  본문 · 스크립트는 join.js, 스타일은 ../style.css + assets/landing.css 를 같이 쓴다. 외부 스크립트 · 글꼴 · 추적 코드 없음.
 -->
-<html lang="ko">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <meta name="robots" content="noindex">
 <meta name="referrer" content="no-referrer">
-<title>트립캡슐 초대</title>
-<style>
-  :root {
-    --brand-start: #0284C7; --accent: #2563EB; --brand-end: #4F46E5;
-    --warm: #C2410C; --warm-deep: #9A3412;
-    --ink: #111418; --sub: #6B7280; --line: #EEF0F3; --bg: #F4F6FB; --card: #FFFFFF;
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0; background: var(--bg); color: var(--ink);
-    font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
-    line-height: 1.5;
-  }
-  header {
-    background: linear-gradient(90deg, var(--brand-start), var(--accent), var(--brand-end));
-    color: #fff; padding: 40px 20px 72px;
-  }
-  header .app { font-weight: 700; opacity: 0.95; }
-  header h1 { margin: 8px 0 0; font-size: 26px; line-height: 1.3; }
-  main { max-width: 480px; margin: -48px auto 40px; padding: 0 16px; }
-  .card { background: var(--card); border-radius: 20px; padding: 24px 20px; box-shadow: 0 8px 24px rgba(17,20,24,0.08); }
-  .label { color: var(--sub); font-size: 14px; margin: 0; }
-  .code { font-size: 34px; font-weight: 800; letter-spacing: 4px; margin: 6px 0 16px; font-variant-numeric: tabular-nums; }
-  button.copy {
-    width: 100%; border: 0; border-radius: 14px; padding: 14px; font-size: 16px; font-weight: 700;
-    color: #fff; background: linear-gradient(135deg, var(--warm), var(--warm-deep)); cursor: pointer;
-  }
-  button.copy:focus-visible, a.store:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
-  .stores { display: grid; gap: 10px; margin-top: 12px; }
-  a.store {
-    display: block; text-align: center; padding: 13px; border-radius: 14px; font-weight: 700;
-    color: var(--ink); background: var(--bg); text-decoration: none;
-  }
-  a.store[hidden] { display: none; }
-  ol { padding-left: 20px; margin: 20px 0 0; color: var(--ink); }
-  ol li { margin: 6px 0; }
-  .hint { color: var(--sub); font-size: 14px; margin-top: 16px; }
-  .missing { color: var(--sub); }
-</style>
+<meta name="theme-color" content="#0277B6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1116" media="(prefers-color-scheme: dark)">
+<title>You're invited to a trip</title>
+<meta name="description" content="A shared album for your group's trip photos and expenses. Tap to join.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TripCapsule">
+<meta property="og:title" content="You're invited to a trip">
+<meta property="og:description" content="A shared album for your group's trip photos and expenses. Tap to join.">
+<meta property="og:url" content="https://tripcapsule.github.io/join/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://tripcapsule.github.io/assets/og.png?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TripCapsule app icon with trip photo cards">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6841861636">
+<script>
+  // Smart App Banner 에 초대 주소를 넘긴다 (스토어 공개 뒤에만 뜬다. 스크립트로 바꾼 값을 Safari 가 읽는지는 미검증, 05 §2.3).
+  (function () {
+    var c = (new URLSearchParams(location.search).get("code") || "").toUpperCase().replace(/[\s-]/g, "");
+    if (!/^[A-HJ-NP-Z2-9]{8}$/.test(c)) return;
+    var m = document.querySelector('meta[name="apple-itunes-app"]');
+    if (m) m.setAttribute("content", "app-id=6841861636, app-argument=https://tripcapsule.github.io/join/?code=" + c);
+  })();
+</script>
+<link rel="icon" href="../assets/icon-180.png">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../assets/landing.css">
 </head>
 <body>
-<header>
-  <div class="app" data-i18n="app">트립캡슐</div>
-  <h1 data-i18n="title">여행에 초대받았어요</h1>
-</header>
-<main>
-  <section class="card">
-    <p class="label" data-i18n="codeLabel">초대 코드</p>
-    <p class="code" id="code" aria-live="polite">—</p>
-    <button class="copy" id="copy" type="button" data-i18n="copy">코드 복사</button>
-    <div class="stores">
-      <a class="store" id="ios" data-i18n="ios">App Store 에서 받기</a>
-      <a class="store" id="android" data-i18n="android">Google Play 에서 받기</a>
+<header class="lp-head">
+  <div class="lp-head-inner">
+    <div class="lp-id">
+      <img class="lp-icon" src="../assets/icon-180.png" alt="" width="56" height="56">
+      <div>
+        <p class="lp-app" data-t="app">TripCapsule</p>
+        <h1 data-t="title">You're invited to a trip</h1>
+      </div>
     </div>
-    <ol>
-      <li data-i18n="step1">앱을 설치하고 로그인해요</li>
-      <li data-i18n="step2">이 링크를 다시 열거나, 여행 목록의 + 버튼에서 "초대 코드로 참여"를 눌러요</li>
-      <li data-i18n="step3">위 코드를 넣으면 일행의 사진과 지출을 함께 볼 수 있어요</li>
-    </ol>
-    <p class="hint" data-i18n="hint">일행이 올린 사진 · 지출 · 장소가 하나의 타임라인으로 남아요.</p>
+    <p class="lp-intro" data-t="intro"></p>
+  </div>
+</header>
+<main class="lp-main">
+  <section class="lp-card">
+    <div class="lp-notice" id="notice" hidden>
+      <p data-t="inApp"></p>
+      <p id="help" hidden></p>
+    </div>
+    <div class="lp-codebox" id="codebox" hidden>
+      <div>
+        <p class="lp-label" data-t="codeLabel"></p>
+        <p class="lp-code" id="code"></p>
+      </div>
+      <button class="lp-copy" id="copy" type="button" data-t="copy"></button>
+    </div>
+    <p class="lp-missing" id="missing" hidden></p>
+    <p class="lp-error" id="copy-error" data-t="copyFailed" hidden></p>
+    <p class="sr-only" id="status" role="status" aria-live="polite"></p>
+    <a class="lp-primary" id="primary" hidden></a>
+    <p class="lp-sub" id="primary-sub" hidden></p>
+    <p class="lp-sub" id="desktop" hidden></p>
+    <p class="lp-alt" id="alt" hidden><a id="alt-link" rel="noopener"></a></p>
+    <hr class="lp-divider">
+    <p class="lp-badges-title" data-t="storesTitle"></p>
+    <div class="lp-badges" id="badges"></div>
+    <ol class="lp-steps" id="steps"></ol>
   </section>
+  <noscript>
+    <section class="lp-card">
+      <p><a href="https://apps.apple.com/app/id6841861636">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.existence.tripcapsule&amp;referrer=utm_source%3Dinvite">Google Play</a></p>
+    </section>
+  </noscript>
 </main>
-<script>
-  "use strict";
-  // 앱 공유 문구의 스토어 주소와 같다 (lib/trip_settings/invite_link.dart).
-  var STORE = {
-    ios: "https://apps.apple.com/app/id6841861636",
-    android: "https://play.google.com/store/apps/details?id=com.existence.tripcapsule"
-  };
-
-  var TEXT = {
-    ko: {
-      app: "트립캡슐", title: "여행에 초대받았어요", codeLabel: "초대 코드", copy: "코드 복사",
-      copied: "복사했어요", ios: "App Store 에서 받기", android: "Google Play 에서 받기",
-      step1: "앱을 설치하고 로그인해요",
-      step2: "이 링크를 다시 열거나, 여행 목록의 + 버튼에서 \"초대 코드로 참여\"를 눌러요",
-      step3: "위 코드를 넣으면 일행의 사진과 지출을 함께 볼 수 있어요",
-      hint: "일행이 올린 사진 · 지출 · 장소가 하나의 타임라인으로 남아요.",
-      noCode: "초대 코드가 없어요. 받은 링크를 다시 열어 주세요.", docTitle: "트립캡슐 초대"
-    },
-    en: {
-      app: "TripCapsule", title: "You're invited to a trip", codeLabel: "Invite code", copy: "Copy code",
-      copied: "Copied", ios: "Get it on the App Store", android: "Get it on Google Play",
-      step1: "Install the app and sign in",
-      step2: "Open this link again, or tap + on the trip list, then \"Join with invite code\"",
-      step3: "Enter the code above to see your group's photos and expenses together",
-      hint: "Everyone's photos, expenses and places stay together on one timeline.",
-      noCode: "No invite code found. Please open the link you received again.", docTitle: "TripCapsule invite"
-    },
-    ja: {
-      app: "TripCapsule", title: "旅行に招待されました", codeLabel: "招待コード", copy: "コードをコピー",
-      copied: "コピーしました", ios: "App Store で入手", android: "Google Play で入手",
-      step1: "アプリをインストールしてログインします",
-      step2: "このリンクをもう一度開くか、旅行一覧の + ボタンから「招待コードで参加」をタップします",
-      step3: "上のコードを入力すると、同行者の写真と支出を一緒に見られます",
-      hint: "みんなの写真・支出・場所がひとつのタイムラインに残ります。",
-      noCode: "招待コードがありません。受け取ったリンクをもう一度開いてください。", docTitle: "TripCapsule 招待"
-    },
-    zh: {
-      app: "TripCapsule", title: "你受邀加入一趟旅行", codeLabel: "邀請碼", copy: "複製邀請碼",
-      copied: "已複製", ios: "從 App Store 下載", android: "從 Google Play 下載",
-      step1: "安裝 App 並登入",
-      step2: "再次開啟這個連結，或在旅行列表點選 + 按鈕，再點「用邀請碼加入」",
-      step3: "輸入上方邀請碼，即可一起查看同行者的照片與支出",
-      hint: "大家的照片、支出與地點都會留在同一條時間軸上。",
-      noCode: "找不到邀請碼。請重新開啟收到的連結。", docTitle: "TripCapsule 邀請"
-    },
-    es: {
-      app: "TripCapsule", title: "Te invitaron a un viaje", codeLabel: "Código de invitación", copy: "Copiar código",
-      copied: "Copiado", ios: "Descárgala en App Store", android: "Descárgala en Google Play",
-      step1: "Instala la app e inicia sesión",
-      step2: "Abre este enlace de nuevo, o toca + en la lista de viajes y luego \"Unirme con un código de invitación\"",
-      step3: "Ingresa el código de arriba para ver juntos las fotos y los gastos del grupo",
-      hint: "Las fotos, los gastos y los lugares de todos quedan en una sola línea de tiempo.",
-      noCode: "No se encontró el código de invitación. Abre de nuevo el enlace que recibiste.", docTitle: "Invitación a TripCapsule"
-    }
-  };
-  // 언어: 한국어 · 일본어 · 중국어(번체로 보인다) · 스페인어 · 그 밖은 영어.
-  var nav = (navigator.language || "ko").toLowerCase();
-  var lang = nav.indexOf("ko") === 0 ? "ko" : nav.indexOf("ja") === 0 ? "ja" : nav.indexOf("zh") === 0 ? "zh" : nav.indexOf("es") === 0 ? "es" : "en";
-  var t = TEXT[lang];
-  document.documentElement.lang = lang === "zh" ? "zh-Hant" : lang;
-  document.title = t.docTitle;
-  Array.prototype.forEach.call(document.querySelectorAll("[data-i18n]"), function (el) {
-    var key = el.getAttribute("data-i18n");
-    if (t[key]) el.textContent = t[key];
-  });
-
-  // 영숫자만 대문자로 8자. 그 밖의 값은 보이지 않는다.
-  var raw = new URLSearchParams(location.search).get("code") || "";
-  var code = raw.toUpperCase().replace(/[^A-Z0-9]/g, "");
-  var valid = code.length === 8;
-  var codeEl = document.getElementById("code");
-  var copyEl = document.getElementById("copy");
-  if (valid) {
-    codeEl.textContent = code.slice(0, 4) + "-" + code.slice(4);
-  } else {
-    codeEl.textContent = t.noCode;
-    codeEl.className = "code missing";
-    codeEl.style.fontSize = "16px";
-    codeEl.style.letterSpacing = "0";
-    copyEl.hidden = true;
-  }
-
-  // 코드를 복사한다. 끝나면(실패해도) then 을 부른다. 복사가 멈춰도 1초 뒤에는 넘어간다.
-  function copyCode(then) {
-    var called = false;
-    var next = function () { if (!called) { called = true; if (then) then(); } };
-    if (!valid || !navigator.clipboard || !navigator.clipboard.writeText) { next(); return; }
-    navigator.clipboard.writeText(code).then(function () {
-      copyEl.textContent = t.copied;
-      next();
-    }, next);
-    setTimeout(next, 1000);
-  }
-
-  copyEl.addEventListener("click", function () { copyCode(); });
-
-  // 기기: Android → Google Play, iPhone · iPad(데스크톱 모드 iPad 포함) → App Store, 그 밖 → 둘 다.
-  var ua = navigator.userAgent || "";
-  var os = /Android/i.test(ua) ? "android"
-    : /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1) ? "ios"
-    : "";
-
-  ["ios", "android"].forEach(function (k) {
-    var el = document.getElementById(k);
-    el.href = STORE[k];
-    el.rel = "noopener";
-    if (os && os !== k) el.hidden = true;
-    // 설치 뒤 붙여넣기로 넣을 수 있게 코드를 먼저 복사하고 스토어로 간다.
-    el.addEventListener("click", function (e) {
-      e.preventDefault();
-      copyCode(function () { location.href = STORE[k]; });
-    });
-  });
-</script>
+<footer class="lp-foot">
+  <nav class="lp-langs" id="langs" aria-label="Language"></nav>
+  <p><a id="home" href="../" data-t="home"></a> · <a id="privacy" href="../privacy/" data-t="privacy"></a></p>
+  <p class="lp-tm" lang="en">Apple and the Apple logo are trademarks of Apple Inc. App Store is a service mark of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.</p>
+  <p class="lp-ua" id="ua" hidden></p>
+</footer>
+<script src="../assets/landing.js"></script>
+<script src="join.js"></script>
 </body>
 </html>
