@@ -23,7 +23,8 @@
   color: #fff;
   padding: 28px 20px 76px;
 }
-.lp-head-inner { max-width: 560px; margin: 0 auto; }
+/* 아래 카드(최대 560 - 좌우 여백 16)와 왼쪽 끝을 맞춘다 */
+.lp-head-inner { max-width: 528px; margin: 0 auto; }
 .lp-id { display: flex; align-items: center; gap: 14px; }
 .lp-icon {
   width: 56px; height: 56px; flex: none;
