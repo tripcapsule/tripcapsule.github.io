@@ -1,0 +1,78 @@
+<!doctype html>
+<!--
+  TripCapsule 계정 삭제 안내 스페인어판. 한국어판(index.html)과 내용을 맞춘다.
+  화면 문구는 lib/l10n/app_es.arb, 삭제 범위는 assets/legal/privacy_es.md §3 과 delete_account() 를 따른다.
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>Eliminar tu cuenta de TripCapsule</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="bar"><a class="brand" href="../">TripCapsule · 트립캡슐</a></header>
+<main class="doc">
+<nav class="langs" aria-label="Language"><a href="./" hreflang="ko">한국어</a> · <a href="en.html" hreflang="en">English</a> · <a href="ja.html" hreflang="ja">日本語</a> · <a href="zh.html" hreflang="zh-Hant">繁體中文</a> · <span aria-current="page">Español</span></nav>
+
+<h1>Eliminar tu cuenta de TripCapsule</h1>
+<p>App: TripCapsule (트립캡슐)<br>
+Desarrollador: TripCapsule</p>
+
+<h2 id="in-app">Eliminarla en la app</h2>
+<ol>
+<li>Abre la app TripCapsule e inicia sesión.</li>
+<li>En la lista de viajes, toca el botón del engranaje (<strong>Ajustes</strong>) arriba a la derecha.</li>
+<li>En <strong>Cuenta</strong>, toca <strong>Eliminar cuenta</strong>.</li>
+<li>Lee el aviso "<strong>¿Eliminar tu cuenta?</strong>" y toca <strong>Eliminar cuenta</strong>.</li>
+</ol>
+<p>En las cuentas creadas con Apple aparece una confirmación más de inicio de sesión con Apple antes de eliminarlas. La eliminación se aplica de inmediato y no se puede deshacer. El Pase de viaje es una compra única, así que no hay ninguna suscripción que cancelar.</p>
+
+<h2 id="by-email">Si no puedes usar la app — solicitud por correo</h2>
+<p>Si desinstalaste la app o no puedes iniciar sesión, puedes solicitar la eliminación en la siguiente dirección.</p>
+<div class="note">
+<p><a href="mailto:existence.developer@gmail.com?subject=%5BTripCapsule%5D%20Solicitud%20de%20eliminaci%C3%B3n%20de%20cuenta">existence.developer@gmail.com</a></p>
+</div>
+<ul>
+<li>Empieza el asunto con <strong>[TripCapsule]</strong>.</li>
+<li>Indícanos cómo iniciabas sesión (Google, Apple, Kakao o LINE) y el correo de esa cuenta o el nombre visible que usabas en la app. Solo lo usamos para confirmar que la cuenta es tuya.</li>
+<li>Responderemos sin demora (normalmente en un plazo de 10 días).</li>
+</ul>
+
+<h2 id="deleted">Datos que se eliminan</h2>
+<ul>
+<li>Tu perfil (nombre visible y otros datos de la cuenta) y el vínculo de inicio de sesión</li>
+<li>Los viajes en los que solo estabas tú, con sus fotos y gastos</li>
+<li>Todas las fotos que subiste (los archivos se eliminan del almacenamiento, normalmente en 24 horas)</li>
+<li>Todos los clips de video que subiste (los archivos de video y miniatura se eliminan del almacenamiento, normalmente en 24 horas)</li>
+<li>Los documentos del viaje que subiste (archivos PDF y de foto)</li>
+<li>Tus gastos "Solo yo"</li>
+<li>Los datos de uso y de errores</li>
+<li>Tu nombre que quedaba en los viajes que ya habías dejado</li>
+<li>Los registros de bloqueo y de consentimiento de ubicación</li>
+<li>Los registros de uso y comunicación de datos de ubicación (registros de que la ubicación de una foto se guardó y quedó visible para los miembros del viaje)</li>
+<li>Los registros de avisos de ubicación compartida y de consulta del historial de ubicación compartida</li>
+<li>La ubicación de los gastos que registraste (los gastos compartidos en sí se conservan en los registros de liquidación de los demás miembros, como se indica abajo)</li>
+</ul>
+
+<h2 id="kept">Datos que se conservan y por cuánto tiempo</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Datos</th><th>Qué se conserva</th><th>Periodo</th></tr></thead>
+<tbody>
+<tr><td>Viajes con otros miembros</td><td>El viaje se conserva y tu nombre cambia a "Exmiembro". En los viajes que organizabas, el rol de organizador pasa al miembro que se unió primero.</td><td>Mientras exista el viaje</td></tr>
+<tr><td>Gastos compartidos</td><td>Se conservan como parte de los registros de liquidación de los demás miembros.</td><td>Mientras existan el gasto y el viaje</td></tr>
+<tr><td>Pases de viaje que compraste</td><td>Se quedan en esos viajes.</td><td>Mientras exista el viaje</td></tr>
+<tr><td>Registros de compra (solo ID de transacción, producto, hora y estado del reembolso)</td><td>Se conservan conforme al artículo 6 del Decreto de Aplicación de la Ley de Protección al Consumidor en el Comercio Electrónico de Corea y no se usan para otro fin.</td><td>Registros de contratos, desistimientos y pagos: 5 años; registros de quejas y controversias: 3 años</td></tr>
+<tr><td>Registros de recompensas por anuncios</td><td>Se eliminan las partes que te identifican.</td><td>Se eliminan junto con el viaje</td></tr>
+<tr><td>Informes de errores y cierres inesperados de la app (Sentry)</td><td>Se recopilan sin vincularlos a tu cuenta, por lo que no pueden eliminarse junto con ella. No contienen nombres, correos, fotos ni ubicaciones.</td><td>Se eliminan en un plazo de 90 días desde su recopilación</td></tr>
+<tr><td>Registros de ubicación de otros miembros</td><td>Si pudiste ver la ubicación de la foto de otro miembro, tu nombre tal como era en ese momento queda como destinatario en los registros de ese miembro. No se elimina al eliminar tu cuenta.</td><td>6 meses desde la fecha del registro</td></tr>
+<tr><td>Copias de seguridad de la base de datos (cifradas)</td><td>Las copias semanales para recuperación ante fallos creadas antes de eliminar tu cuenta todavía contienen la información eliminada. Solo el operador puede descifrarlas y no se usan para nada más que la recuperación. Los archivos de fotos, videos y documentos no se incluyen en las copias.</td><td>28 días desde la fecha de la copia (como máximo 28 días desde la eliminación)</td></tr>
+<tr><td>Registros de gestión de denuncias</td><td>Se conservan aunque se eliminen la foto o la cuenta denunciadas.</td><td>Un año desde que el operador las gestiona</td></tr>
+</tbody>
+</table></div>
+<p class="muted">Consulta los detalles en <a href="../privacy/es.html#sec-3">Política de privacidad, 3. Conservación y eliminación</a>. Para eliminar solo fotos, gastos o viajes sin eliminar tu cuenta, elimínalos en la app.</p>
+</main>
+</body>
+</html>

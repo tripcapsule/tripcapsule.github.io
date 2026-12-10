@@ -30,7 +30,7 @@
 <li>使用紀錄、錯誤資訊：使用功能（建立旅行、加入、上傳照片、記錄支出等）之時間與次數、於旅行畫面查看之分頁、旅行天數、人數、使用上限等數值、裝置語言與地區設定（例如 ko_KR）、無法還原為旅行資訊之隨機旅行區分值、App 錯誤內容、App 版本與作業系統類型（不含姓名、旅行名稱、照片、位置）。</li>
 <li>檢舉、封鎖紀錄：被檢舉之照片、旅行資料、影片片段、事由、時間、檢舉人，以及檢舉當時上傳者與檔案位置（儲存鍵值）之副本；封鎖者、被封鎖者、旅行、時間。僅營運者可檢視。</li>
 <li>使用限制紀錄：檢舉之處理結果（維持、警告、刪除）與處理時間、警告及刪除之累計次數、是否限制上傳及其事由與時間。僅營運者可檢視；處理結果將以裝置通知（營運通知）告知上傳者（警告、刪除、限制上傳）及檢舉人（已處理）。</li>
-<li>防止不當使用紀錄：各帳號之請求類型與時間（照片與旅行資料之上傳及下載、刪除照片、查詢匯率、搜尋地點、確認旅行通行證、撤銷 Apple 權杖、寫入支出與行程、輸入錯誤或已過期之邀請碼）。僅用於次數限制，僅營運者可檢視。</li>
+<li>防止不當使用紀錄：各帳號之請求類型與時間（照片與旅行資料之上傳及下載、刪除照片、查詢匯率、搜尋地點、確認旅行通行證、撤銷 Apple 權杖、寫入支出與行程、輸入錯誤或已過期之邀請碼）。上傳照片時，為計算每日及總容量上限，亦記錄所上傳檔案之大小。僅用於次數及容量限制，僅營運者可檢視。</li>
 <li>位置使用同意紀錄：是否同意使用拍攝地點及其時間、是否同意彙整接收位置提供通知及詢問時間、裝置地區代碼（例如 KR）。</li>
 <li>年齡確認紀錄：註冊時確認已滿 14 歲之時間（由伺服器記錄；此功能推出前註冊之帳號為空白）。僅用於確認已遵守未滿 14 歲不得註冊之限制，僅營運者可檢視。</li>
 <li>條款變更公告紀錄：服務條款、隱私權政策及位置服務條款之變更公告於本 App 顯示之時間、確認之時間與所作選擇（同意、不同意），以及註冊時同意之服務條款、隱私權政策版本（生效日期）。僅用於證明已公告變更並確認是否同意，其他成員無法檢視。</li>
@@ -55,7 +55,7 @@
 <li>已刪除之照片、影片、縮圖及旅行資料檔案，將儘速（通常於 24 小時內）自儲存空間刪除。</li>
 <li>各旅行最後查看時間於每次開啟旅行時更新，並於退出或被移出旅行、旅行或帳號被刪除時刪除。</li>
 <li>年齡確認紀錄僅保留首次確認之時間，不再變更。</li>
-<li>防止不當使用紀錄每日刪除已滿 1 日者，刪除帳號時亦一併刪除。</li>
+<li>防止不當使用紀錄每日刪除已滿 1 日者（所上傳檔案大小之紀錄於滿 2 日後刪除），刪除帳號時亦一併刪除。</li>
 <li>旅行通行證退款時，超過免費上限之照片及該旅行之影片片段，將於退款滿 7 日後對其他成員隱藏（照片自最晚上傳者起），並於隱藏之日起滿 1 年後刪除（服務條款第 6 條）。被隱藏者仍向上傳者本人顯示。</li>
 <li>5 年內無任何成員開啟之免費旅行，得於 90 日前通知後，連同照片、支出一併刪除（服務條款第 5 條）。已購買旅行通行證之旅行不會刪除。</li>
 <li>刪除已連結 Apple、Kakao、LINE 之帳號，或解除該登入方式之連結時，將向各服務請求解除連結（撤銷 Apple 權杖、中斷 Kakao 連結、撤銷 LINE 權杖）。即使請求失敗，仍繼續刪除或解除。</li>
@@ -72,9 +72,9 @@
 </ul>
 <h2 id="sec-4"><a class="anchor" href="#sec-4">4. 委託處理之對象（委託處理、跨境傳輸）</a></h2>
 <h3 id="sec-4-1"><a class="anchor" href="#sec-4-1">4-1. 委託處理與跨境傳輸</a></h3>
-<p>處理作業委託予下列業者，其中部分於韓國境外處理。使用服務期間，資料將透過網路隨時傳輸，並保存至刪除帳號或委託契約終止為止。</p>
+<p>處理作業委託予下列業者，其中部分於韓國境外處理。使用服務期間，資料將透過網路隨時傳輸，並保存至刪除帳號或委託契約終止為止。惟 RevenueCat 之旅行通行證購買紀錄，即使刪除帳號，仍於第 3 條所定購買紀錄保存期間（5 年）內保存，期滿後刪除。</p>
 <div class="table-wrap"><table><thead><tr><th>接收方（聯絡方式）</th><th>國家</th><th>項目</th><th>目的</th></tr></thead><tbody><tr><td>Supabase Inc. (supabase.com)</td><td>美國公司，伺服器位於日本東京</td><td>登入資訊、顯示名稱、各旅行使用之名字、旅行（含成員、地點名稱）、支出（含支出地點）、照片資訊（拍攝時間、地點）、影片片段資訊、旅行資料資訊、行程、各旅行最後查看時間、防止不當使用紀錄、使用紀錄、檢舉、封鎖、使用限制紀錄、位置使用同意紀錄、年齡確認紀錄、條款變更公告紀錄、位置資訊利用、提供事實確認資料、位置提供告知紀錄、查閱紀錄、通知資訊</td><td>資料儲存、伺服器營運</td></tr><tr><td>Cloudflare, Inc. (cloudflare.com)</td><td>美國公司，儲存位置為亞太地區（國家由 Cloudflare 決定）</td><td>照片檔案、影片片段檔案（影片、縮圖）、旅行資料檔案</td><td>檔案儲存</td></tr><tr><td>GitHub, Inc. (github.com)</td><td>美國</td><td>加密之資料庫備份檔案（僅營運者可解密）；建立備份期間，執行伺服器暫時處理資料庫內容</td><td>災難復原用備份</td></tr><tr><td>Google LLC (google.com)</td><td>美國</td><td>Google 登入資訊、正在檢視之地圖範圍、（Android）用於取得地點名稱之座標（拍攝地點、支出地點、照片群組位置）</td><td>登入、地圖、地址轉換</td></tr><tr><td>Google LLC (Places API, developers.google.com/maps)</td><td>美國</td><td>支出地點之搜尋關鍵字、搜尋時正在檢視之地圖中心座標、App 語言（經由營運者之伺服器傳送，不傳送姓名、帳號或裝置資訊）</td><td>搜尋支出地點之店家、地點</td></tr><tr><td>Apple Inc. (apple.com)</td><td>美國</td><td>Apple 登入資訊、（iPhone）用於取得地點名稱之座標（拍攝地點、支出地點、照片群組位置）、（iPhone）通知權杖、通知內容</td><td>登入、地址轉換、傳送裝置通知（Apple 推播通知服務）</td></tr><tr><td>Google LLC (Firebase Cloud Messaging, firebase.google.com)</td><td>美國</td><td>通知權杖、Firebase 安裝 ID、通知內容（旅行名稱、成員顯示名稱、件數；位置提供通知為接收之成員名稱、照片張數；不含金額、地點、座標、照片）</td><td>發送裝置通知（iPhone 之通知亦經由本服務傳送至 Apple）</td></tr><tr><td>Google LLC (AdMob, admob.google.com)</td><td>美國</td><td>用於確認獎勵之 App 使用者編號、旅行編號</td><td>確認廣告觀看完成</td></tr><tr><td>RevenueCat, Inc. (revenuecat.com)</td><td>美國</td><td>App 使用者編號、旅行通行證購買紀錄</td><td>確認應用程式商店付款與處理退款</td></tr><tr><td>Functional Software, Inc.（Sentry，sentry.io）</td><td>美國</td><td>App 錯誤與異常終止內容（錯誤訊息、程式碼位置）、裝置型號、作業系統、App 版本、錯誤發生前之畫面移動紀錄（不傳送姓名、電子郵件、照片、位置、螢幕截圖，不保存 IP 位址）</td><td>分析錯誤原因（90 日內刪除）</td></tr><tr><td>Kakao (kakaocorp.com)</td><td>大韓民國</td><td>Kakao 登入資訊</td><td>登入</td></tr><tr><td>LY Corporation (lycorp.co.jp)</td><td>日本</td><td>LINE 登入資訊</td><td>登入</td></tr></tbody></table></div>
-<p>若不希望資料跨境傳輸，可刪除帳號以停止處理，此時將無法使用服務。各公司之聯絡方式為其隱私權政策頁面（supabase.com/privacy、cloudflare.com/privacypolicy、policies.google.com/privacy、apple.com/legal/privacy、revenuecat.com/privacy、privacy.kakao.com、lycorp.co.jp/en/company/privacypolicy）所載之詢問窗口。</p>
+<p>若不希望資料跨境傳輸，可刪除帳號以停止處理，此時將無法使用服務。各公司之聯絡方式為其隱私權政策頁面（supabase.com/privacy、cloudflare.com/privacypolicy、docs.github.com/site-policy/privacy-policies、policies.google.com/privacy、apple.com/legal/privacy、revenuecat.com/privacy、sentry.io/privacy、privacy.kakao.com、lycorp.co.jp/en/company/privacypolicy）所載之詢問窗口。</p>
 <h3 id="sec-4-2"><a class="anchor" href="#sec-4-2">4-2. 廣告服務直接蒐集之資訊</a></h3>
 <p>使用者選擇觀看廣告時，內建於本 App 之 Google AdMob 為顯示廣告及防止無效點擊，將直接蒐集裝置之廣告識別碼、IP 位址、裝置資訊及與廣告之互動，並依 Google 之隱私權政策（policies.google.com/privacy）處理，營運者不會取得。本 App 不要求個人化廣告。在 iPhone 上，本 App 不會顯示作業系統之追蹤許可視窗（App Tracking Transparency），因此 iPhone 之廣告識別碼（IDFA）不會傳送給廣告服務。於接近或已達上限之旅行中開啟廣告說明時，為預先載入廣告，可能開始此項蒐集。</p>
 <p>於歐洲經濟區、英國、瑞士等須取得同意之地區，首次準備廣告時將顯示 Google 之同意視窗，並可隨時於設定 &gt; 廣告隱私權設定中變更。</p>
