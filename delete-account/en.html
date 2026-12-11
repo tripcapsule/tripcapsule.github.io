@@ -26,7 +26,7 @@ Developer: TripCapsule</p>
 <li>Open the TripCapsule app and sign in.</li>
 <li>On the trip list, tap the gear button (<strong>Settings</strong>) at the top right.</li>
 <li>Under <strong>Account</strong>, tap <strong>Delete account</strong>.</li>
-<li>Read the "<strong>Delete your account?</strong>" dialog and tap <strong>Delete</strong>.</li>
+<li>Read the "<strong>Delete your account?</strong>" dialog and tap <strong>Delete account</strong>.</li>
 </ol>
 <p>Accounts created with Apple show one more Apple sign-in confirmation before deletion. Deletion takes effect right away and cannot be undone. A Trip Pass is a one-time purchase, so there is no subscription to cancel.</p>
 
@@ -48,11 +48,11 @@ Developer: TripCapsule</p>
 <li>All photos you uploaded (photo files are removed from storage, usually within 24 hours)</li>
 <li>All video clips you uploaded (video and thumbnail files are removed from storage, usually within 24 hours)</li>
 <li>Trip docs you uploaded (PDF and photo files)</li>
-<li>Your private expenses</li>
+<li>Your "Only me" expenses</li>
 <li>Usage and error data</li>
 <li>Your name left in trips you had already left</li>
 <li>Block records and location consent records</li>
-<li>Location use and disclosure records (records that a photo location was stored and became visible to trip members)</li>
+<li>Location use and disclosure records (records that a photo or video location was stored and became visible to trip members)</li>
 <li>Location sharing notification records and location sharing history viewing records</li>
 <li>The expense locations of expenses you recorded (shared expenses themselves remain in the other members' settlement records, as below)</li>
 </ul>
@@ -61,13 +61,13 @@ Developer: TripCapsule</p>
 <div class="table-wrap"><table>
 <thead><tr><th>Data</th><th>What remains</th><th>Period</th></tr></thead>
 <tbody>
-<tr><td>Trips with other members</td><td>The trip remains and your name changes to "Former member". For trips you own, ownership passes to the member who joined first.</td><td>While the trip exists</td></tr>
+<tr><td>Trips with other members</td><td>The trip remains and your name changes to "Former member". For trips you organize, the organizer role passes to the member who joined first.</td><td>While the trip exists</td></tr>
 <tr><td>Shared expenses</td><td>Remain as part of the other members' settlement records.</td><td>While the expense and trip exist</td></tr>
 <tr><td>Trip Passes you bought</td><td>Stay with those trips.</td><td>While the trip exists</td></tr>
 <tr><td>Purchase records (transaction ID, product, time and refund status only)</td><td>Kept under Article 6 of the Enforcement Decree of the Korean Act on Consumer Protection in Electronic Commerce and not used for anything else.</td><td>Contract, withdrawal and payment records 5 years; complaint and dispute records 3 years</td></tr>
 <tr><td>Ad reward records</td><td>The parts that identify you are deleted.</td><td>Deleted with the trip</td></tr>
 <tr><td>App error and crash reports (Sentry)</td><td>Collected without linking to your account, so they cannot be deleted together with it. They contain no names, emails, photos or locations.</td><td>Deleted within 90 days of collection</td></tr>
-<tr><td>Other members' location verification records</td><td>If you could see another member's photo location, your name as it was at the time stays in that member's records as a recipient. It is not removed when you delete your account.</td><td>6 months from the record date</td></tr>
+<tr><td>Other members' location verification records</td><td>If you could see another member's photo or video location, your name as it was at the time stays in that member's records as a recipient. It is not removed when you delete your account.</td><td>6 months from the record date</td></tr>
 <tr><td>Database backups (encrypted)</td><td>Weekly disaster-recovery backups made before you deleted your account still contain the deleted information. Only the operator can decrypt them, and they are used for nothing other than recovery. Photo, video and document files are not included in backups.</td><td>28 days from the backup date (at most 28 days from your deletion)</td></tr>
 <tr><td>Report handling records</td><td>Remain even if the reported photo or account is deleted.</td><td>One year after the operator handles them</td></tr>
 </tbody>
