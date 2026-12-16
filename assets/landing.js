@@ -10,16 +10,18 @@
   var PKG = "com.existence.tripcapsule";
   var APP_STORE = "https://apps.apple.com/app/id6841861636";
   var PLAY = "https://play.google.com/store/apps/details?id=" + PKG;
-  var LANGS = ["ko", "en", "ja", "zh", "es"];
-  var LANG_NAMES = { ko: "한국어", en: "English", ja: "日本語", zh: "繁體中文", es: "Español" };
-  var HTML_LANG = { ko: "ko", en: "en", ja: "ja", zh: "zh-Hant", es: "es" };
+  var LANGS = ["ko", "en", "ja", "zh", "es", "vi"];
+  var LANG_NAMES = { ko: "한국어", en: "English", ja: "日本語", zh: "繁體中文", es: "Español", vi: "Tiếng Việt" };
+  var HTML_LANG = { ko: "ko", en: "en", ja: "ja", zh: "zh-Hant", es: "es", vi: "vi" };
   // 공식 배지 파일 (assets/badges). 직접 번역한 배지는 쓰지 않는다 (Apple 규정, 03 §3).
   var BADGE = {
     ko: { as: "apple_ko-kr.svg", gp: "gp_ko.png" },
     en: { as: "apple_en-us.svg", gp: "gp_en.png" },
     ja: { as: "apple_ja-jp.svg", gp: "gp_ja.png" },
     zh: { as: "apple_zh-tw.svg", gp: "gp_zh-tw.png" },
-    es: { as: "apple_es-mx.svg", gp: "gp_es.png" }
+    es: { as: "apple_es-mx.svg", gp: "gp_es.png" },
+    // 베트남어 공식 배지는 아직 받지 않아 영어 배지를 쓴다 (2026-12-16 베트남어 추가).
+    vi: { as: "apple_en-us.svg", gp: "gp_en.png" }
   };
 
   // 사이트 뿌리 주소: 이 파일(…/assets/landing.js) 위치에서 구한다. join/ · join/ko/ · app/ 어디서 불러도 맞다.
@@ -118,15 +120,16 @@
     var img = document.createElement("img");
     img.src = ROOT + "assets/badges/" + BADGE[lang][kind];
     img.alt = alt;
-    img.className = kind + (kind === "gp" && lang === "en" ? " en" : "");
+    var enGp = BADGE[lang].gp === "gp_en.png";
+    img.className = kind + (kind === "gp" && enGp ? " en" : "");
     if (kind === "as") {
       // SVG 원본 폭 (높이 40 기준): ko 129.7 · en/es 119.7 · ja/zh 108.9
-      var w = { ko: 129.7, en: 119.7, es: 119.7, ja: 108.9, zh: 108.9 }[lang];
+      var w = { ko: 129.7, en: 119.7, es: 119.7, vi: 119.7, ja: 108.9, zh: 108.9 }[lang];
       var h = large ? 48 : 40;
       img.width = Math.round(w * h / 40);
       img.height = h;
     } else {
-      var gh = large ? (lang === "en" ? 71 : 62) : (lang === "en" ? 60 : 52);
+      var gh = large ? (enGp ? 71 : 62) : (enGp ? 60 : 52);
       img.height = gh;
       img.width = Math.round(646 * gh / 250);
     }

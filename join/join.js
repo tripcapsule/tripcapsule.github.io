@@ -105,6 +105,25 @@
       stepNoCode: "Escribe el código en \"Unirme con un código de invitación\"",
       noCode: "No encontramos el código de invitación. Pídele a quien te invitó que te envíe el enlace otra vez.",
       home: "Inicio de TripCapsule", privacy: "Política de privacidad", docTitle: "Te invitaron a un viaje"
+    },
+    vi: {
+      app: "TripCapsule", title: "Bạn được mời tham gia một chuyến đi", intro: "Album chuyến đi để cùng chia sẻ ảnh và chi phí",
+      codeLabel: "Mã mời", copy: "Sao chép", copied: "Đã sao chép",
+      copyFailed: "Không sao chép được. Hãy nhấn giữ mã để sao chép.",
+      install: "Tải ứng dụng và tham gia", installSub: "Sao chép mã và mở App Store",
+      installSubNoCode: "Mở App Store",
+      openAndroid: "Tham gia trên TripCapsule", openAndroidSub: "Sao chép mã và mở ứng dụng (hoặc Google Play)",
+      openAndroidSubNoCode: "Mở ứng dụng (hoặc Google Play)",
+      escapeIos: "Tham gia trên TripCapsule", escapeAndroid: "Mở bằng trình duyệt khác", escapeChrome: "Mở trong trình duyệt",
+      helpIos: "Không mở được? Hãy mở bằng Safari từ menu\u00a0⋯",
+      helpAndroid: "Không mở được? Hãy mở bằng trình duyệt từ menu ⋮",
+      ios: "Tải về trên App Store", android: "Tải về trên Google Play",
+      desktop: "Hãy mở liên kết này trên điện thoại",
+      step1: "Cài ứng dụng và đăng nhập",
+      step2: "Dán mã vào \"Tham gia bằng mã mời\"",
+      stepNoCode: "Nhập mã nhận được vào \"Tham gia bằng mã mời\"",
+      noCode: "Không tìm thấy mã mời. Hãy nhờ người mời gửi lại liên kết.",
+      home: "Trang chủ TripCapsule", privacy: "Chính sách quyền riêng tư", docTitle: "Bạn được mời tham gia một chuyến đi"
     }
   };
 

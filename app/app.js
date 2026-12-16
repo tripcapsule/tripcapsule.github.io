@@ -56,6 +56,15 @@
       inApp: "Es posible que la tienda no se abra desde el chat",
       helpIos: "Si no se abre, toca ⋯ o el botón de compartir y elige la opción para abrir en Safari",
       home: "Inicio de TripCapsule", privacy: "Política de privacidad", docTitle: "TripCapsule"
+    },
+    vi: {
+      app: "TripCapsule", title: "Chuyến đi kết thúc, tất cả thành một câu chuyện", intro: "Album chung cho ảnh và chi phí của cả nhóm",
+      f1: "Mỗi nhóm ảnh giống nhau chỉ giữ tấm đẹp nhất, cả nhóm cùng chọn", f2: "Ảnh của cả nhóm, sắp theo ngày và địa điểm", f3: "Chia tiền cũng xong trong một bước",
+      get: "Tải ứng dụng", ios: "Tải về trên App Store", android: "Tải về trên Google Play",
+      escapeIos: "Mở bằng Safari", escapeAndroid: "Mở bằng trình duyệt khác", escapeChrome: "Mở trong trình duyệt",
+      inApp: "Cửa hàng có thể không mở được từ ứng dụng trò chuyện",
+      helpIos: "Nếu không mở được, hãy nhấn ⋯ hoặc nút chia sẻ và chọn mở bằng Safari",
+      home: "Trang chủ TripCapsule", privacy: "Chính sách quyền riêng tư", docTitle: "TripCapsule"
     }
   };
 
