@@ -14,7 +14,7 @@
 <main class="doc">
 <nav class="langs" aria-label="Language"><a href="ko.html" hreflang="ko">한국어</a> · <a href="en.html" hreflang="en">English</a> · <a href="ja.html" hreflang="ja">日本語</a> · <a href="zh.html" hreflang="zh-Hant">繁體中文</a> · <span aria-current="page">Español</span></nav>
 <h1>Términos del servicio de ubicación</h1>
-<p>Fecha de entrada en vigor: 16 de diciembre de 2026</p>
+<p>Fecha de entrada en vigor: 17 de diciembre de 2026</p>
 <blockquote><p>Esta es una traducción de referencia. Si hay alguna diferencia entre esta versión y la versión en coreano, prevalece la versión en coreano.</p></blockquote>
 <h2 id="sec"><a class="anchor" href="#sec">Artículo 1 (Objeto)</a></h2>
 <p>Estos términos establecen, conforme a la Ley de Protección y Uso de Información de Ubicación de Corea (la "Ley de Información de Ubicación"), los derechos, obligaciones y responsabilidades del operador de TripCapsule (el "operador") y de los titulares de datos personales de ubicación (el "Usuario") respecto de los servicios basados en ubicación de la app TripCapsule (la "App").</p>
@@ -47,7 +47,7 @@
 <h2 id="sec-7"><a class="anchor" href="#sec-7">Artículo 7 (Quién puede ver la información personal de ubicación)</a></h2>
 <p>1. Las ubicaciones de captura, y los grupos de lugares y las huellas generados a partir de ellas, solo las ven los miembros de ese viaje. Si un miembro comparte la historia del viaje como imagen, quien la reciba también puede ver la ruta que aparece en ella. Las huellas se generan solo a partir de las ubicaciones de captura de las fotos.</p>
 <p>2. Las ubicaciones de los gastos las ven los miembros que pueden ver ese gasto; la de un gasto "Solo yo", solo el Usuario que lo registró.</p>
-<p>3. El Usuario decide quiénes son los miembros mediante el código de invitación, y el operador no revela la información personal de ubicación a quien no sea miembro. Sin embargo, como se indica en el apartado 1, si un miembro comparte una imagen de la historia del viaje, quien la reciba puede ver la ruta que aparece en ella.</p>
+<p>3. El Usuario decide quiénes son los miembros mediante el código de invitación, y el operador no revela la información personal de ubicación a quien no sea miembro (salvo las imágenes de la historia del viaje compartidas según el apartado 1).</p>
 <p>4. El Usuario confirma en la pantalla de consentimiento los destinatarios (los miembros de ese viaje) y la finalidad (los servicios del artículo 4) antes de aceptar.</p>
 <ul>
 <li>Aviso de cada entrega: Cada vez que el operador muestra una ubicación de captura a los miembros, avisa al Usuario de inmediato, en la App y con una notificación al dispositivo (push), del destinatario (nombre del miembro), la fecha y hora de la entrega y la finalidad (si el Usuario desactiva las notificaciones en la configuración del dispositivo, solo en la App).</li>
@@ -57,7 +57,7 @@
 </ul>
 <h2 id="sec-8"><a class="anchor" href="#sec-8">Artículo 8 (Encargo del tratamiento de la información personal de ubicación)</a></h2>
 <p>El operador encarga el tratamiento de la información personal de ubicación o usa funciones externas de la siguiente manera.</p>
-<div class="table-wrap"><table><thead><tr><th>Destinatario</th><th>Detalles</th><th>Notas</th></tr></thead><tbody><tr><td>Supabase Inc. (servidores en Tokio, Japón)</td><td>Almacenamiento de ubicaciones de captura, ubicaciones de gastos, celdas de nombres de lugares, registros de consentimiento, registros de confirmación, registros de avisos de ubicación compartida y registros de consulta del historial de ubicación compartida</td><td>Almacenamiento de datos y operación de servidores</td></tr><tr><td>Apple Inc. (iPhone) / Google LLC (Android)</td><td>Coordenadas para obtener nombres de lugares (ubicaciones de captura de fotos y videos, ubicaciones de gastos y, tras el consentimiento, el centro de los grupos de fotos en la pantalla de selección de fotos)</td><td>Función de geocodificación del sistema operativo del dispositivo. No pasa por los servidores del operador</td></tr><tr><td>Google LLC</td><td>El área del mapa que se ve en la pantalla del mapa</td><td>Visualización de Google Maps</td></tr><tr><td>Google LLC (Places API)</td><td>Términos de búsqueda de lugares para ubicaciones de gastos y las coordenadas del centro del mapa que se ve al buscar</td><td>Búsqueda de tiendas y lugares para ubicaciones de gastos. Se envían a través de los servidores del operador; no se envían nombres ni datos de la cuenta o del dispositivo</td></tr></tbody></table></div>
+<div class="table-wrap"><table><thead><tr><th>Destinatario</th><th>Detalles</th><th>Notas</th></tr></thead><tbody><tr><td>Supabase Inc. (servidores en Tokio, Japón)</td><td>Almacenamiento de ubicaciones de captura, ubicaciones de gastos, celdas de nombres de lugares, registros de consentimiento, registros de confirmación, registros de avisos de ubicación compartida y registros de consulta del historial de ubicación compartida</td><td>Almacenamiento de datos y operación de servidores</td></tr><tr><td>Apple Inc. (iPhone) / Google LLC (Android)</td><td>Coordenadas para obtener nombres de lugares (ubicaciones de captura de fotos y videos, ubicaciones de gastos y, tras el consentimiento, el centro de los grupos de fotos en la pantalla de selección de fotos)</td><td>Función de geocodificación del sistema operativo del dispositivo. No pasa por los servidores del operador</td></tr><tr><td>Google LLC</td><td>El área del mapa que se ve en la pantalla del mapa</td><td>Visualización de Google Maps</td></tr><tr><td>Google LLC (Places API)</td><td>Términos de búsqueda de lugares para ubicaciones de gastos y las coordenadas del centro del mapa que se ve al buscar</td><td>Búsqueda de tiendas y lugares para ubicaciones de gastos. Se envían a través de los servidores del operador; no se envían nombres ni datos de la cuenta o del dispositivo</td></tr><tr><td>GitHub, Inc. (Estados Unidos)</td><td>Archivos cifrados de copia de seguridad de la base de datos con la información almacenada en Supabase indicada arriba (solo el operador puede descifrarlos)</td><td>Copias de seguridad para recuperación ante fallos (artículo 9, apartado 4)</td></tr></tbody></table></div>
 <h2 id="sec-9"><a class="anchor" href="#sec-9">Artículo 9 (Periodo de conservación y destrucción de la información personal de ubicación)</a></h2>
 <p>1. Las ubicaciones de captura se destruyen sin demora en el primero de los siguientes momentos:</p>
 <ul>
@@ -107,12 +107,12 @@
 <li>Representante: Injae Jo (조인재)</li>
 <li>Domicilio: 경기도 안양시 동안구 동편로39번길 20-5, 202호(관양동), República de Corea</li>
 <li>Número de registro comercial: 273-76-00656</li>
-<li>Número de registro como prestador de servicios basados en ubicación: aún no registrado (se registrará dentro de 1 mes después del inicio del servicio, conforme al artículo 9-2 de la Ley de Información de Ubicación)</li>
+<li>Número de registro como prestador de servicios basados en ubicación: trámite presentado el 15 de diciembre de 2026; el número se agregará cuando sea aceptado</li>
 <li>Teléfono: +82 508-4804-5005</li>
 <li>Contacto: <a href="mailto:existence.developer@gmail.com">existence.developer@gmail.com</a></li>
 </ul>
 <h2 id="sec-19"><a class="anchor" href="#sec-19">Disposición adicional</a></h2>
-<p>Estos términos entran en vigor el 16 de diciembre de 2026.</p>
+<p>Estos términos entran en vigor el 17 de diciembre de 2026.</p>
 </main>
 </body>
 </html>
