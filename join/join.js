@@ -1,5 +1,5 @@
 /*
-  초대 페이지 본문 스크립트. join/index.html(영어 미리보기) · join/{ko,en,ja,zh,es}/index.html 이 함께 쓴다.
+  초대 페이지 본문 스크립트. join/index.html(영어 미리보기) · join/{ko,en,ja,zh,es,vi}/index.html 이 함께 쓴다.
   미리보기(<head>)는 보내는 사람 언어, 본문은 받는 사람 언어(?lang= → 브라우저 언어 → 영어)다 (04 §3).
   환경별 주 버튼은 05 §1.4 표를 따른다. 화면 구성은 06 §1. 문구 원본은 04 §1.5 이고,
   04 에 없는 환경별 버튼 · 안내 문구(open-android · escape-* · step2Android · step2Ios 등)는 05 §1.3 · §1.6 의
@@ -12,13 +12,13 @@
 
   var TEXT = {
     ko: {
-      app: "트립캡슐", title: "여행에 초대받았어요", intro: "사진과 경비를 함께 모으는 여행 앨범",
+      app: "트립캡슐", title: "여행에 초대받았어요", intro: "일행과 사진 · 경비를 한곳에 모으는 여행 앨범",
       codeLabel: "초대 코드", copy: "복사", copied: "복사했어요",
       copyFailed: "복사하지 못했어요. 코드를 길게 눌러 복사해 주세요.",
       install: "앱 설치하고 참여하기", installSub: "코드가 복사되고 App Store로 이동해요",
       installSubNoCode: "App Store로 이동해요",
-      openAndroid: "트립캡슐에서 참여하기", openAndroidSub: "코드가 복사되고 앱이 열려요 (없으면 Google Play)",
-      openAndroidSubNoCode: "앱이 열려요 (없으면 Google Play)",
+      openAndroid: "트립캡슐에서 참여하기", openAndroidSub: "코드가 복사되고 앱이 열려요 (앱이 없으면 Google Play로 이동)",
+      openAndroidSubNoCode: "앱이 열려요 (앱이 없으면 Google Play로 이동)",
       escapeIos: "트립캡슐에서 참여하기", escapeAndroid: "다른 브라우저로 열기", escapeChrome: "브라우저에서 열기",
       helpIos: "안 열리면\u00a0⋯ 메뉴에서 Safari로 열어 주세요",
       helpAndroid: "안 열리면 ⋮ 메뉴에서 브라우저로 열어 주세요",
@@ -31,14 +31,14 @@
       home: "트립캡슐 홈", privacy: "개인정보처리방침", docTitle: "여행에 초대받았어요"
     },
     en: {
-      app: "TripCapsule", title: "You're invited to a trip", intro: "A shared trip album for photos and expenses",
+      app: "TripCapsule", title: "You're invited to a trip", intro: "A shared album for your group's trip photos and expenses",
       codeLabel: "Invite code", copy: "Copy", copied: "Copied",
       copyFailed: "Couldn't copy. Press and hold the code to copy it.",
       install: "Get the app and join", installSub: "Copies the code and opens the App Store",
       installSubNoCode: "Opens the App Store",
-      openAndroid: "Join in TripCapsule", openAndroidSub: "Copies the code and opens the app (or Google Play)",
-      openAndroidSubNoCode: "Opens the app (or Google Play)",
-      escapeIos: "Join in TripCapsule", escapeAndroid: "Open in another browser", escapeChrome: "Open in browser",
+      openAndroid: "Join on TripCapsule", openAndroidSub: "Copies the code and opens the app (or Google Play if it isn't installed)",
+      openAndroidSubNoCode: "Opens the app (or Google Play if it isn't installed)",
+      escapeIos: "Join on TripCapsule", escapeAndroid: "Open in another browser", escapeChrome: "Open in browser",
       helpIos: "Not opening? Open it in Safari from the\u00a0⋯ menu",
       helpAndroid: "Not opening? Open it in your browser from the ⋮ menu",
       ios: "Download on the App Store", android: "Get it on Google Play",
@@ -50,13 +50,13 @@
       home: "TripCapsule home", privacy: "Privacy Policy", docTitle: "You're invited to a trip"
     },
     ja: {
-      app: "TripCapsule", title: "旅行に招待されました", intro: "写真と費用をみんなでまとめる旅のアルバム",
+      app: "TripCapsule", title: "旅行に招待されました", intro: "みんなの写真と費用をひとつにまとめる旅のアルバム",
       codeLabel: "招待コード", copy: "コピー", copied: "コピーしました",
       copyFailed: "コピーできませんでした。コードを長押ししてコピーしてください。",
       install: "アプリを入れて参加する", installSub: "コードをコピーしてApp Storeを開きます",
       installSubNoCode: "App Storeを開きます",
-      openAndroid: "TripCapsuleで参加する", openAndroidSub: "コードをコピーしてアプリを開きます（ない場合はGoogle Play）",
-      openAndroidSubNoCode: "アプリを開きます（ない場合はGoogle Play）",
+      openAndroid: "TripCapsuleで参加する", openAndroidSub: "コードをコピーしてアプリを開きます（アプリがない場合はGoogle Playへ）",
+      openAndroidSubNoCode: "アプリを開きます（アプリがない場合はGoogle Playへ）",
       escapeIos: "TripCapsuleで参加する", escapeAndroid: "別のブラウザで開く", escapeChrome: "ブラウザで開く",
       helpIos: "開かない場合は\u00a0⋯ メニューからSafariで開いてください",
       helpAndroid: "開かない場合は ⋮ メニューからブラウザで開いてください",
@@ -69,13 +69,13 @@
       home: "TripCapsuleホーム", privacy: "プライバシーポリシー", docTitle: "旅行に招待されました"
     },
     zh: {
-      app: "TripCapsule", title: "你受邀加入一趟旅行", intro: "和旅伴一起收集照片與花費的旅行相簿",
+      app: "TripCapsule", title: "你受邀加入一趟旅行", intro: "把同行旅伴的照片和花費收在同一本旅行相簿",
       codeLabel: "邀請碼", copy: "複製", copied: "已複製",
       copyFailed: "無法複製，請長按邀請碼複製。",
       install: "下載 App 並加入", installSub: "會複製邀請碼並前往 App Store",
       installSubNoCode: "前往 App Store",
-      openAndroid: "用 TripCapsule 加入", openAndroidSub: "會複製邀請碼並開啟 App（沒有則前往 Google Play）",
-      openAndroidSubNoCode: "開啟 App（沒有則前往 Google Play）",
+      openAndroid: "用 TripCapsule 加入", openAndroidSub: "會複製邀請碼並開啟 App（尚未安裝則前往 Google Play）",
+      openAndroidSubNoCode: "開啟 App（尚未安裝則前往 Google Play）",
       escapeIos: "用 TripCapsule 加入", escapeAndroid: "用其他瀏覽器開啟", escapeChrome: "用瀏覽器開啟",
       helpIos: "打不開時，請從\u00a0⋯ 選單改用 Safari 開啟",
       helpAndroid: "打不開時，請從 ⋮ 選單改用瀏覽器開啟",
@@ -88,13 +88,13 @@
       home: "TripCapsule 首頁", privacy: "隱私權政策", docTitle: "你受邀加入一趟旅行"
     },
     es: {
-      app: "TripCapsule", title: "Te invitaron a un viaje", intro: "Un álbum de viaje para compartir fotos y gastos",
+      app: "TripCapsule", title: "Te invitaron a un viaje", intro: "Un álbum compartido para las fotos y los gastos del grupo",
       codeLabel: "Código de invitación", copy: "Copiar", copied: "Copiado",
       copyFailed: "No se pudo copiar. Mantén presionado el código para copiarlo.",
       install: "Descarga la app y únete", installSub: "Copia el código y abre la App Store",
       installSubNoCode: "Abre la App Store",
-      openAndroid: "Únete en TripCapsule", openAndroidSub: "Copia el código y abre la app (o Google Play)",
-      openAndroidSubNoCode: "Abre la app (o Google Play)",
+      openAndroid: "Únete en TripCapsule", openAndroidSub: "Copia el código y abre la app (o Google Play si no la tienes)",
+      openAndroidSubNoCode: "Abre la app (o Google Play si no la tienes)",
       escapeIos: "Únete en TripCapsule", escapeAndroid: "Abrir en otro navegador", escapeChrome: "Abrir en el navegador",
       helpIos: "¿No se abre? Ábrelo en Safari desde el menú\u00a0⋯",
       helpAndroid: "¿No se abre? Ábrelo en el navegador desde el menú ⋮",
@@ -107,17 +107,17 @@
       home: "Inicio de TripCapsule", privacy: "Política de privacidad", docTitle: "Te invitaron a un viaje"
     },
     vi: {
-      app: "TripCapsule", title: "Bạn được mời tham gia một chuyến đi", intro: "Album chuyến đi để cùng chia sẻ ảnh và chi phí",
+      app: "TripCapsule", title: "Bạn được mời tham gia một chuyến đi", intro: "Album chung cho ảnh và chi phí chuyến đi của cả nhóm",
       codeLabel: "Mã mời", copy: "Sao chép", copied: "Đã sao chép",
       copyFailed: "Không sao chép được. Hãy nhấn giữ mã để sao chép.",
       install: "Tải ứng dụng và tham gia", installSub: "Sao chép mã và mở App Store",
       installSubNoCode: "Mở App Store",
-      openAndroid: "Tham gia trên TripCapsule", openAndroidSub: "Sao chép mã và mở ứng dụng (hoặc Google Play)",
-      openAndroidSubNoCode: "Mở ứng dụng (hoặc Google Play)",
+      openAndroid: "Tham gia trên TripCapsule", openAndroidSub: "Sao chép mã và mở ứng dụng (hoặc Google Play nếu chưa cài)",
+      openAndroidSubNoCode: "Mở ứng dụng (hoặc Google Play nếu chưa cài)",
       escapeIos: "Tham gia trên TripCapsule", escapeAndroid: "Mở bằng trình duyệt khác", escapeChrome: "Mở trong trình duyệt",
       helpIos: "Không mở được? Hãy mở bằng Safari từ menu\u00a0⋯",
       helpAndroid: "Không mở được? Hãy mở bằng trình duyệt từ menu ⋮",
-      ios: "Tải về trên App Store", android: "Tải về trên Google Play",
+      ios: "Download on the App Store", android: "Get it on Google Play",
       desktop: "Hãy mở liên kết này trên điện thoại",
       step1: "Cài ứng dụng và đăng nhập",
       step2: "Dán mã vào \"Tham gia bằng mã mời\"",
@@ -258,7 +258,7 @@
     ol.appendChild(li);
   });
 
-  $("home").href = L.ROOT;
+  $("home").href = L.ROOT + lang + "/";
   $("privacy").href = L.ROOT + "privacy/" + lang + ".html";
   L.langNav($("langs"), lang);
   L.showUa($("ua"));

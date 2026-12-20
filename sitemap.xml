@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 이 파일은 site/build_home.py 가 만든다. 초대 페이지(join/)는 noindex 라 넣지 않는다. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://tripcapsule.github.io/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.github.io/ko/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.github.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.github.io/zh/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tripcapsule.github.io/vi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tripcapsule.github.io/"/>
+  </url>
+  <url>
+    <loc>https://tripcapsule.github.io/ko/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.github.io/ko/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.github.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.github.io/zh/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tripcapsule.github.io/vi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tripcapsule.github.io/"/>
+  </url>
+  <url>
+    <loc>https://tripcapsule.github.io/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.github.io/ko/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.github.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.github.io/zh/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tripcapsule.github.io/vi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tripcapsule.github.io/"/>
+  </url>
+  <url>
+    <loc>https://tripcapsule.github.io/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.github.io/ko/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.github.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.github.io/zh/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tripcapsule.github.io/vi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tripcapsule.github.io/"/>
+  </url>
+  <url>
+    <loc>https://tripcapsule.github.io/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.github.io/ko/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.github.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.github.io/zh/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tripcapsule.github.io/vi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tripcapsule.github.io/"/>
+  </url>
+  <url>
+    <loc>https://tripcapsule.github.io/es/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.github.io/ko/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.github.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.github.io/zh/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tripcapsule.github.io/vi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tripcapsule.github.io/"/>
+  </url>
+  <url>
+    <loc>https://tripcapsule.github.io/vi/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.github.io/ko/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.github.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.github.io/zh/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tripcapsule.github.io/vi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tripcapsule.github.io/"/>
+  </url>
+  <url>
+    <loc>https://tripcapsule.github.io/privacy/ko.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.github.io/privacy/ko.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.github.io/privacy/en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.github.io/privacy/ja.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.github.io/privacy/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.github.io/privacy/es.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tripcapsule.github.io/privacy/vi.html"/>
+  </url>
+  <url>
+    <loc>https://tripcapsule.github.io/privacy/en.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.github.io/privacy/ko.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.github.io/privacy/en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.github.io/privacy/ja.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.github.io/privacy/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.github.io/privacy/es.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tripcapsule.github.io/privacy/vi.html"/>
+  </url>
+  <url>
+    <loc>https://tripcapsule.github.io/privacy/ja.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.github.io/privacy/ko.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.github.io/privacy/en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.github.io/privacy/ja.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.github.io/privacy/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.github.io/privacy/es.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tripcapsule.github.io/privacy/vi.html"/>
+  </url>
+  <url>
+    <loc>https://tripcapsule.github.io/privacy/zh.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.github.io/privacy/ko.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.github.io/privacy/en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.github.io/privacy/ja.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.github.io/privacy/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.github.io/privacy/es.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tripcapsule.github.io/privacy/vi.html"/>
+  </url>
+  <url>
+    <loc>https://tripcapsule.github.io/privacy/es.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.github.io/privacy/ko.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.github.io/privacy/en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.github.io/privacy/ja.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.github.io/privacy/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.github.io/privacy/es.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tripcapsule.github.io/privacy/vi.html"/>
+  </url>
+  <url>
+    <loc>https://tripcapsule.github.io/privacy/vi.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.github.io/privacy/ko.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.github.io/privacy/en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.github.io/privacy/ja.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.github.io/privacy/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.github.io/privacy/es.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tripcapsule.github.io/privacy/vi.html"/>
+  </url>
+  <url>
+    <loc>https://tripcapsule.github.io/terms/ko.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.github.io/terms/ko.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.github.io/terms/en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.github.io/terms/ja.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.github.io/terms/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.github.io/terms/es.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tripcapsule.github.io/terms/vi.html"/>
+  </url>
+  <url>
+    <loc>https://tripcapsule.github.io/terms/en.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.github.io/terms/ko.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.github.io/terms/en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.github.io/terms/ja.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.github.io/terms/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.github.io/terms/es.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tripcapsule.github.io/terms/vi.html"/>
+  </url>
+  <url>
+    <loc>https://tripcapsule.github.io/terms/ja.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.github.io/terms/ko.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.github.io/terms/en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.github.io/terms/ja.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.github.io/terms/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.github.io/terms/es.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tripcapsule.github.io/terms/vi.html"/>
+  </url>
+  <url>
+    <loc>https://tripcapsule.github.io/terms/zh.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.github.io/terms/ko.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.github.io/terms/en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.github.io/terms/ja.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.github.io/terms/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.github.io/terms/es.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tripcapsule.github.io/terms/vi.html"/>
+  </url>
+  <url>
+    <loc>https://tripcapsule.github.io/terms/es.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.github.io/terms/ko.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.github.io/terms/en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.github.io/terms/ja.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.github.io/terms/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.github.io/terms/es.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tripcapsule.github.io/terms/vi.html"/>
+  </url>
+  <url>
+    <loc>https://tripcapsule.github.io/terms/vi.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.github.io/terms/ko.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.github.io/terms/en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.github.io/terms/ja.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.github.io/terms/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.github.io/terms/es.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tripcapsule.github.io/terms/vi.html"/>
+  </url>
+  <url>
+    <loc>https://tripcapsule.github.io/location/ko.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.github.io/location/ko.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.github.io/location/en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.github.io/location/ja.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.github.io/location/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.github.io/location/es.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tripcapsule.github.io/location/vi.html"/>
+  </url>
+  <url>
+    <loc>https://tripcapsule.github.io/location/en.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.github.io/location/ko.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.github.io/location/en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.github.io/location/ja.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.github.io/location/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.github.io/location/es.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tripcapsule.github.io/location/vi.html"/>
+  </url>
+  <url>
+    <loc>https://tripcapsule.github.io/location/ja.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.github.io/location/ko.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.github.io/location/en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.github.io/location/ja.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.github.io/location/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.github.io/location/es.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tripcapsule.github.io/location/vi.html"/>
+  </url>
+  <url>
+    <loc>https://tripcapsule.github.io/location/zh.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.github.io/location/ko.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.github.io/location/en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.github.io/location/ja.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.github.io/location/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.github.io/location/es.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tripcapsule.github.io/location/vi.html"/>
+  </url>
+  <url>
+    <loc>https://tripcapsule.github.io/location/es.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.github.io/location/ko.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.github.io/location/en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.github.io/location/ja.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.github.io/location/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.github.io/location/es.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tripcapsule.github.io/location/vi.html"/>
+  </url>
+  <url>
+    <loc>https://tripcapsule.github.io/location/vi.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.github.io/location/ko.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.github.io/location/en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.github.io/location/ja.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.github.io/location/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.github.io/location/es.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tripcapsule.github.io/location/vi.html"/>
+  </url>
+  <url>
+    <loc>https://tripcapsule.github.io/delete-account/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.github.io/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.github.io/delete-account/en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.github.io/delete-account/ja.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.github.io/delete-account/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.github.io/delete-account/es.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tripcapsule.github.io/delete-account/vi.html"/>
+  </url>
+  <url>
+    <loc>https://tripcapsule.github.io/delete-account/en.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.github.io/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.github.io/delete-account/en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.github.io/delete-account/ja.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.github.io/delete-account/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.github.io/delete-account/es.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tripcapsule.github.io/delete-account/vi.html"/>
+  </url>
+  <url>
+    <loc>https://tripcapsule.github.io/delete-account/ja.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.github.io/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.github.io/delete-account/en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.github.io/delete-account/ja.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.github.io/delete-account/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.github.io/delete-account/es.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tripcapsule.github.io/delete-account/vi.html"/>
+  </url>
+  <url>
+    <loc>https://tripcapsule.github.io/delete-account/zh.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.github.io/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.github.io/delete-account/en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.github.io/delete-account/ja.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.github.io/delete-account/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.github.io/delete-account/es.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tripcapsule.github.io/delete-account/vi.html"/>
+  </url>
+  <url>
+    <loc>https://tripcapsule.github.io/delete-account/es.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.github.io/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.github.io/delete-account/en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.github.io/delete-account/ja.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.github.io/delete-account/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.github.io/delete-account/es.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tripcapsule.github.io/delete-account/vi.html"/>
+  </url>
+  <url>
+    <loc>https://tripcapsule.github.io/delete-account/vi.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.github.io/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.github.io/delete-account/en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.github.io/delete-account/ja.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.github.io/delete-account/zh.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.github.io/delete-account/es.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tripcapsule.github.io/delete-account/vi.html"/>
+  </url>
+  <url>
+    <loc>https://tripcapsule.github.io/tokushoho/</loc>
+  </url>
+  <url>
+    <loc>https://tripcapsule.github.io/app/</loc>
+  </url>
+</urlset>

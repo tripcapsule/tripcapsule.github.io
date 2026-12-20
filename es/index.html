@@ -1,0 +1,163 @@
+<!doctype html>
+<!--
+  트립캡슐 첫 화면 es 판(/es/). 이 파일은 site/build_home.py 가 만든다. 직접 고치지 말고 생성기를 고친다.
+  여행 이야기 엔딩 이미지 · App Store 지원 URL · Google OAuth 홈페이지가 이 첫 화면을 가리킨다. 외부 스크립트 · 글꼴 · 추적 코드 없음.
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#F6F4EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1427" media="(prefers-color-scheme: dark)">
+<title>TripCapsule — El álbum del viaje, entre todos</title>
+<meta name="description" content="Reúne en un álbum las fotos de todos los que viajaron. Al terminar, el viaje se guarda en una cápsula que se reabre cada año esa misma semana. Con mapa, cuentas e historia del viaje.">
+<link rel="canonical" href="https://tripcapsule.github.io/es/">
+<link rel="alternate" hreflang="ko" href="https://tripcapsule.github.io/ko/">
+<link rel="alternate" hreflang="en" href="https://tripcapsule.github.io/en/">
+<link rel="alternate" hreflang="ja" href="https://tripcapsule.github.io/ja/">
+<link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.github.io/zh/">
+<link rel="alternate" hreflang="es" href="https://tripcapsule.github.io/es/">
+<link rel="alternate" hreflang="vi" href="https://tripcapsule.github.io/vi/">
+<link rel="alternate" hreflang="x-default" href="https://tripcapsule.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TripCapsule">
+<meta property="og:title" content="TripCapsule — El álbum del viaje, entre todos">
+<meta property="og:description" content="Reúne en un álbum las fotos de todos los que viajaron. Al terminar, el viaje se guarda en una cápsula que se reabre cada año esa misma semana. Con mapa, cuentas e historia del viaje.">
+<meta property="og:url" content="https://tripcapsule.github.io/es/">
+<meta property="og:locale" content="es_MX">
+<meta property="og:image" content="https://tripcapsule.github.io/assets/og.png?v=3">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ícono de la app TripCapsule con tarjetas de fotos de viaje">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6841861636">
+<link rel="icon" href="../assets/icon-180.png">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../assets/home.css">
+<script>
+  // 휴대폰에서는 그 기기의 배지 하나만 보인다(데스크톱은 둘 다). 스크립트가 없으면 둘 다 보인다.
+  (function () {
+    var u = navigator.userAgent || "", c = document.documentElement;
+    if (/Android/i.test(u)) c.className += " os-android";
+    else if (/iPhone|iPad|iPod/i.test(u) || (/Macintosh/i.test(u) && navigator.maxTouchPoints > 1)) c.className += " os-ios";
+    // 스크롤 연출(assets/home.js). 첫 그리기 전에 motion 을 달아야 숨김 → 등장이 깜빡이지 않는다.
+    // 움직임 줄이기 · IntersectionObserver 없음 · 스크립트 꺼짐이면 달지 않아 내용이 바로 보인다.
+    // home.js 가 2.5초 안에 돌지 못하면(내려받기 실패) motion 을 떼어 숨긴 내용을 되살린다.
+    var rm = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!rm && "IntersectionObserver" in window) {
+      c.className += " motion";
+      setTimeout(function () { if (!window.TC_MOTION) c.className = c.className.replace(/\bmotion\b/, ""); }, 2500);
+    }
+  })();
+</script>
+<script src="../assets/home.js" defer></script>
+</head>
+<body class="home">
+<header class="top">
+  <div class="container">
+    <a class="brand" href="./"><img src="../assets/icon-180.png" alt="" width="32" height="32">TripCapsule</a>
+    <details class="lang">
+      <summary aria-label="Idioma"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>Español</span></summary>
+      <ul><li><a href="../ko/" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/" hreflang="en" lang="en">English</a></li><li><a href="../ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="../zh/" hreflang="zh-TW" lang="zh-Hant">繁體中文</a></li><li><a href="../es/" hreflang="es" lang="es" aria-current="page">Español</a></li><li><a href="../vi/" hreflang="vi" lang="vi">Tiếng Việt</a></li></ul>
+    </details>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="container">
+      <div>
+        <p class="eyebrow rv">Un viaje, una cápsula</p>
+        <h1 class="rv">El álbum del viaje,<br>entre todos</h1>
+        <p class="lead rv">Reúne en un solo lugar las fotos de todos los que viajaron. Cuando el viaje termina, se guarda en una cápsula, y cada año, esa misma semana, se vuelve a abrir.</p>
+        <div class="rv"><div class="badges"><a class="badge badge-as" href="https://apps.apple.com/app/id6841861636" rel="noopener"><img class="as" src="../assets/badges/apple_es-mx.svg" alt="Descárgalo en el App Store" width="144" height="48"></a><a class="badge badge-gp" href="https://play.google.com/store/apps/details?id=com.existence.tripcapsule&amp;referrer=utm_source%3Dweb" rel="noopener"><img class="gp" src="../assets/badges/gp_es.png" alt="Disponible en Google Play" width="160" height="62"></a></div></div>
+      </div>
+      <div class="hero-visual rv rise"><figure class="device" data-shot="01_home" role="img" aria-label="Pantalla Mis cápsulas: una cápsula abierta con fotos por día"><div class="screen"><div class="sk" aria-hidden="true"><i class="t1"></i><i class="t3"></i><div class="cover"><span class="pill"></span></div><div class="row"><i class="av c2"></i><i class="av c3"></i><i class="av c4"></i><i class="t3"></i></div><div class="grid"><i class="c2"></i><i class="c5"></i><i class="c3"></i><i class="c4"></i><i class="c6"></i><i class="c1"></i></div><div class="card"><i class="t2"></i><i class="t3"></i></div></div></div></figure></div>
+    </div>
+  </section>
+
+  <section class="section" id="capsule">
+    <div class="container capsule">
+      <div>
+        <p class="sec-eyebrow rv">Así funciona la cápsula</p>
+        <h2 class="sec-title rv">El viaje termina.<br>El álbum, no.</h2>
+        <p class="sec-lead rv">Cada viaje tiene su cápsula. El grupo la llena junto, se cierra cuando llega el momento y se reabre cada año.</p>
+        <ol class="steps"><li class="rv"><h3>Llénenla juntos<span class="when">Hasta 30 días después</span></h3><p>Todos suben fotos durante el viaje y también al volver.</p><div class="peek rv rise"><figure class="device" data-shot="08_filling" role="img" aria-label="Cápsula abierta: las fotos del grupo llenan la cuadrícula y se ven los días que faltan para que se cierre"><div class="screen"><div class="sk" aria-hidden="true"><div class="row"><i class="t1"></i><span class="due"><b></b><i></i></span></div><i class="t3"></i><div class="row"><i class="av c2"></i><i class="av c3"></i><i class="av c4"></i><i class="av c1"></i></div><div class="grid"><i class="c1"></i><i class="c2"></i><i class="c3"></i><i class="c4"></i><i class="c5"></i><i class="c6"></i><i class="c3 grow"></i><i class="c1 grow"></i><i class="c6 grow"></i><i class="empty"></i><i class="empty"></i><i class="empty"></i></div><div class="card"><div class="row"><i class="av c3"></i><i class="t2"></i></div></div><i class="btn"></i></div></div></figure></div></li><li class="rv"><h3>Se cierra<span class="when">Automáticamente</span></h3><p>A los 30 días la cápsula se cierra sola. También pueden cerrarla antes.</p><div class="peek rv rise"><figure class="device" data-shot="09_sealed" role="img" aria-label="Cápsula cerrada: la portada de la cápsula con un candado"><div class="screen"><div class="sk" aria-hidden="true"><i class="t3"></i><i class="t1"></i><div class="seal"><div class="seal-in"><span class="lock"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V7.8a3.5 3.5 0 0 1 7 0v2.7"/></svg></span></div></div><div class="months"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div><div class="card"><div class="row"><i class="av c1"></i><i class="t2"></i></div><div class="row"><i class="av c3"></i><i class="t3"></i></div></div><div class="grid dim"><i class="c2"></i><i class="c5"></i><i class="c3"></i><i class="c6"></i><i class="c1"></i><i class="c4"></i></div></div></div></figure></div></li><li class="rv"><h3>Se reabre<span class="when">Cada año, esa semana</span></h3><p>Cada año, cuando vuelve esa semana, te traemos de nuevo las fotos.</p><div class="peek rv rise"><figure class="device" data-shot="06_reopen" role="img" aria-label="Cápsula reabierta: fotos del viaje de hace un año"><div class="screen"><div class="sk" aria-hidden="true"><i class="t3"></i><i class="t1"></i><div class="cover" style="background:#C9D4DE"></div><div class="chips"><i></i><i></i><i></i></div><div class="grid"><i class="c5"></i><i class="c1"></i><i class="c3"></i><i class="c6"></i><i class="c4"></i><i class="c2"></i></div></div></div></figure></div></li></ol>
+        <p class="callout rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.1"/></svg><span>Aun con la cápsula cerrada, pueden seguir agregando fotos y gastos.</span></p>
+      </div>
+      <div class="capsule-visual"><figure class="device stage" data-active="2"><div class="screen"><div class="frame f0" data-shot="08_filling" role="img" aria-label="Cápsula abierta: las fotos del grupo llenan la cuadrícula y se ven los días que faltan para que se cierre"><div class="sk" aria-hidden="true"><div class="row"><i class="t1"></i><span class="due"><b></b><i></i></span></div><i class="t3"></i><div class="row"><i class="av c2"></i><i class="av c3"></i><i class="av c4"></i><i class="av c1"></i></div><div class="grid"><i class="c1"></i><i class="c2"></i><i class="c3"></i><i class="c4"></i><i class="c5"></i><i class="c6"></i><i class="c3 grow"></i><i class="c1 grow"></i><i class="c6 grow"></i><i class="empty"></i><i class="empty"></i><i class="empty"></i></div><div class="card"><div class="row"><i class="av c3"></i><i class="t2"></i></div></div><i class="btn"></i></div></div><div class="frame f1" data-shot="09_sealed" role="img" aria-label="Cápsula cerrada: la portada de la cápsula con un candado"><div class="sk" aria-hidden="true"><i class="t3"></i><i class="t1"></i><div class="seal"><div class="seal-in"><span class="lock"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V7.8a3.5 3.5 0 0 1 7 0v2.7"/></svg></span></div></div><div class="months"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div><div class="card"><div class="row"><i class="av c1"></i><i class="t2"></i></div><div class="row"><i class="av c3"></i><i class="t3"></i></div></div><div class="grid dim"><i class="c2"></i><i class="c5"></i><i class="c3"></i><i class="c6"></i><i class="c1"></i><i class="c4"></i></div></div></div><div class="frame f2" data-shot="06_reopen" role="img" aria-label="Cápsula reabierta: fotos del viaje de hace un año"><div class="sk" aria-hidden="true"><i class="t3"></i><i class="t1"></i><div class="cover" style="background:#C9D4DE"></div><div class="chips"><i></i><i></i><i></i></div><div class="grid"><i class="c5"></i><i class="c1"></i><i class="c3"></i><i class="c6"></i><i class="c4"></i><i class="c2"></i></div></div></div></div></figure></div>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="container">
+      <p class="sec-eyebrow rv">Funciones</p>
+      <h2 class="sec-title rv">De las fotos a las cuentas,<br>todo el viaje en una app</h2>
+      <div class="features"><article class="feature"><div class="feature-text rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="3" width="14" height="14" rx="2.5"/><path d="M17 21H5.5A2.5 2.5 0 0 1 3 18.5V7"/><path d="M7 14l3.5-3.5 2.5 2.5 2-2 4 4"/><circle cx="16" cy="7.5" r="1.3"/></svg></span><h3>Las fotos de todos, en un álbum</h3><p>Las fotos de cada quien se ordenan solas por día y lugar. El itinerario y los documentos del viaje, en el mismo sitio.</p></div><figure class="device rv rise" data-shot="02_album" role="img" aria-label="Fotos del viaje: las fotos del grupo ordenadas por día y lugar"><div class="screen"><div class="sk" aria-hidden="true"><i class="t1"></i><div class="tabs"><i></i><i></i><i></i><i></i></div><i class="t3"></i><div class="grid"><i class="c1"></i><i class="c2"></i><i class="c3"></i><i class="c5"></i><i class="c6"></i><i class="c4"></i></div><i class="t3"></i><div class="grid"><i class="c3"></i><i class="c4"></i><i class="c1"></i><i class="c6"></i><i class="c5"></i><i class="c2"></i></div></div></div></figure></article><article class="feature"><div class="feature-text rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><path d="M14 17l2 2 4-4.5"/></svg></span><h3>Solo las fotos del viaje</h3><p>Encontramos las fotos de las fechas del viaje y, de las parecidas, te sugerimos solo una.</p></div><figure class="device rv rise" data-shot="03_picker" role="img" aria-label="Selector de fotos: fotos sugeridas de las fechas del viaje, marcadas"><div class="screen"><div class="sk" aria-hidden="true"><i class="t1"></i><i class="t2"></i><div class="grid"><i class="c1 chk"></i><i class="c2"></i><i class="c3 chk"></i><i class="c5 off"></i><i class="c4 chk"></i><i class="c6"></i><i class="c2 chk"></i><i class="c1 off"></i><i class="c3"></i><i class="c6 chk"></i><i class="c5"></i><i class="c4 off"></i><i class="c1"></i><i class="c3 chk"></i><i class="c2"></i></div><i class="btn"></i></div></div></figure></article><article class="feature"><div class="feature-text rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg></span><h3>Su recorrido en el mapa</h3><p>Cada foto marca un pin y ves toda la ruta de un vistazo. La ubicación solo se usa si lo aceptas.</p></div><figure class="device rv rise" data-shot="04_map" role="img" aria-label="Mapa: un pin por cada foto y la ruta entre ellos"><div class="screen"><div class="sk" aria-hidden="true"><i class="t1"></i><div class="tabs"><i></i><i></i><i></i><i></i></div><div class="map"><svg viewBox="0 0 200 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><mask id="route-mask" maskUnits="userSpaceOnUse" x="-20" y="-20" width="240" height="360"><path class="route-draw" d="M40 270 C60 220 70 200 100 180 S150 140 140 90 S120 50 160 30" pathLength="1" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-dasharray="1 1"/></mask></defs><path d="M-10 90 L210 60 M-10 210 L210 250 M60 -10 L90 330 M150 -10 L130 330" stroke="#fff" stroke-width="7"/><path d="M20 40 Q40 30 60 40 L60 80 L20 80Z M120 120 h50 v40 h-50Z" fill="#D8DECF"/><path d="M40 270 C60 220 70 200 100 180 S150 140 140 90 S120 50 160 30" mask="url(#route-mask)" fill="none" stroke="#13244F" stroke-width="3" stroke-dasharray="6 6" stroke-linecap="round"/><g fill="#1E47C8" stroke="#fff" stroke-width="3"><circle class="pin" cx="40" cy="270" r="8"/><circle class="pin" cx="100" cy="180" r="8"/><circle class="pin" cx="140" cy="95" r="8"/><circle class="pin" cx="160" cy="30" r="8"/></g></svg></div><div class="card"><div class="row"><i class="av c1"></i><i class="t2"></i></div></div></div></div></figure></article><article class="feature"><div class="feature-text rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span><h3>Las cuentas, en un solo paso</h3><p>Quién le debe a quién y cuánto, al instante, aunque hayan gastado en varias monedas.</p></div><figure class="device rv rise" data-shot="05_settle" role="img" aria-label="Cuentas: quién le paga a quién y cuánto"><div class="screen"><div class="sk" aria-hidden="true"><i class="t1"></i><div class="tabs"><i></i><i></i><i></i><i></i></div><div class="card"><i class="t3"></i><div class="row"><i class="av c1"></i><i class="t3"></i><i class="amt"></i></div><div class="row"><i class="av c3"></i><i class="t3"></i><i class="amt"></i></div></div><div class="card"><div class="row"><i class="av c2"></i><i class="t2"></i></div><div class="row"><i class="av c4"></i><i class="t2"></i></div><div class="row"><i class="av c6"></i><i class="t2"></i></div></div><i class="btn"></i></div></div></figure></article><article class="feature"><div class="feature-text rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8 6.5h2.5M11.5 6.5H14M15 6.5h1"/><path d="M5 16l4-4 3 3 2-2 5 5"/></svg></span><h3>Al terminar, una sola historia</h3><p>Convierte el viaje en una historia para deslizar, guárdala como imágenes y compártela en el chat del grupo.</p></div><figure class="device rv rise" data-shot="07_story" role="img" aria-label="Historia del viaje: el viaje contado en fotos para deslizar"><div class="screen"><div class="sk" aria-hidden="true"><div class="story"><div class="bars"><b></b><b></b><b></b><b></b></div><div class="cap"><i></i><i></i></div></div></div></div></figure></article></div>
+    </div>
+  </section>
+
+  <section class="section" id="invite">
+    <div class="container">
+      <div class="invite rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></span><div><h2>Invita al grupo con un enlace</h2><p>Quien lo recibe instala la app y pega el código de invitación. Nada más. A quienes no usen la app se les puede agregar solo por nombre para incluirlos en las cuentas.</p></div></div>
+    </div>
+  </section>
+
+  <section class="section" id="pricing">
+    <div class="container">
+      <p class="sec-eyebrow rv">Precios</p>
+      <h2 class="sec-title rv">Empieza gratis.<br>Compra un pase solo si lo necesitas.</h2>
+      <div class="plans">
+        <article class="plan rv">
+          <h3 class="price">Gratis</h3>
+          <p class="meta">Por viaje</p>
+          <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>150 fotos</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>¿Necesitas más? Mira un anuncio solo si tú lo eliges: +5 fotos cada vez, hasta 10 veces por viaje (+50)</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>No aparecen anuncios mientras usas la app</span></li></ul>
+        </article>
+        <article class="plan pass rv">
+          <span class="tag">Una vez por viaje</span>
+          <h3>Pase de viaje</h3>
+          <p class="price local">Precio local en tu tienda de apps</p>
+          <p class="meta">Pago único para este viaje · Sin renovación automática</p>
+          <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>1,500 fotos para todo el grupo</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>50 videos de hasta 15 s</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Uno lo compra y lo usa todo el grupo</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Sin anuncios</span></li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="trust">
+    <div class="container">
+      <p class="sec-eyebrow rv">Con tranquilidad</p>
+      <h2 class="sec-title rv">Tus fotos, solo para tu grupo</h2>
+      <ul class="trust"><li class="rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18.5 14a6.5 6.5 0 0 1 3 6"/></svg></span><div><h3>Solo los miembros del viaje ven tus fotos</h3><p>Las fotos solo las ven quienes se unieron al viaje.</p></div></li><li class="rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><path d="M9.5 10l1.8 1.8 3.2-3.4"/></svg></span><div><h3>Ubicación solo con tu permiso</h3><p>La ubicación de las fotos aparece en el mapa solo si lo aceptas, y puedes desactivarla en Ajustes cuando quieras.</p></div></li><li class="rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2.5"/><path d="M10.5 8v4l3.5-2z"/><path d="M8 20h8"/></svg></span><div><h3>Anuncios solo cuando tú eliges</h3><p>No pedimos anuncios personalizados ni enviamos notificaciones promocionales.</p></div></li></ul>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container faq-wrap">
+      <h2 class="sec-title rv">Preguntas frecuentes</h2>
+      <div class="faq"><details class="rv"><summary>¿Todos en el grupo necesitan la app?</summary><div class="a"><p>Para subir fotos, sí. A quienes no usen la app se les puede agregar solo por nombre para incluirlos al dividir los gastos.</p></div></details><details class="rv"><summary>¿Puedo crear un viaje que ya hice?</summary><div class="a"><p>Sí. Solo elige las fechas y encontraremos las fotos que tomaste en esos días.</p></div></details><details class="rv"><summary>¿Las fotos desaparecen cuando se cierra la cápsula?</summary><div class="a"><p>No. Puedes seguir viéndolo todo y agregando fotos y gastos. Solo hay una excepción: un viaje gratuito que ningún miembro abra durante 5 años puede eliminarse, con aviso 90 días antes (<a href="../terms/es.html#sec-5">Términos del servicio, sección 5</a>). Los viajes con Pase de viaje nunca se eliminan.</p></div></details><details class="rv"><summary>¿Qué incluye la versión gratuita?</summary><div class="a"><p>Cada viaje incluye 150 fotos gratis. Si necesitas más, puedes mirar un anuncio cuando tú lo elijas para sumar 5 fotos cada vez, hasta 10 veces por viaje. Para más fotos y videos de 15 segundos, compra un Pase de viaje, un pago único para ese viaje.</p></div></details><details class="rv"><summary>¿Cómo inicio sesión?</summary><div class="a"><p>Con tu cuenta de Google, Apple, Kakao o LINE. Debes tener 14 años o más para registrarte. Con Google solo usamos tu nombre y tu correo para identificar tu cuenta; no accedemos a tus contactos, fotos, Drive ni Calendar. Más detalles en la <a href="../privacy/es.html#sec-1-1">Política de privacidad</a>.</p></div></details><details class="rv"><summary>¿Cómo elimino mi cuenta?</summary><div class="a"><p>En la app, ve a Ajustes &gt; Eliminar cuenta. Si no puedes usar la app, sigue los pasos de la <a href="../delete-account/es.html">página para eliminar la cuenta</a> y pídelo por correo.</p></div></details></div>
+    </div>
+  </section>
+
+  <section class="section" id="support">
+    <div class="container">
+      <div class="support rv">
+        <h2>Contacto</h2>
+        <a class="mail" href="mailto:existence.developer@gmail.com?subject=%5BTripCapsule%5D%20"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7l8 6 8-6"/></svg><span>Enviar un correo</span></a>
+        <div><p>¿Dudas o problemas? Escríbenos por correo.</p><p class="addr">existence.developer@gmail.com</p><p>Escribe [TripCapsule] en el asunto del correo.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="foot">
+  <div class="container">
+    <ul class="policies"><li><a href="../privacy/es.html">Política de privacidad</a></li><li><a href="../terms/es.html">Términos del servicio</a></li><li><a href="../location/es.html">Términos del servicio de ubicación</a></li><li><a href="../delete-account/es.html">Eliminar cuenta</a></li><li><a href="../terms/es.html#sec-12">Información del vendedor</a></li><li><a href="../tokushoho/" lang="ja">特定商取引法に基づく表記</a></li></ul>
+    <p class="langs-line" aria-label="Otros idiomas"><a href="../ko/" hreflang="ko" lang="ko">한국어</a> <a href="../en/" hreflang="en" lang="en">English</a> <a href="../ja/" hreflang="ja" lang="ja">日本語</a> <a href="../zh/" hreflang="zh-TW" lang="zh-Hant">繁體中文</a> <span aria-current="page" lang="es">Español</span> <a href="../vi/" hreflang="vi" lang="vi">Tiếng Việt</a></p>
+    <p class="tm" lang="en">Apple and the Apple logo are trademarks of Apple Inc. App Store is a service mark of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.</p>
+    <p class="copy">© 2026 TripCapsule</p>
+  </div>
+</footer>
+</body>
+</html>

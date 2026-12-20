@@ -10,12 +10,22 @@
 <meta name="color-scheme" content="light dark">
 <meta name="referrer" content="no-referrer">
 <title>Eliminar tu cuenta de TripCapsule</title>
+<meta name="theme-color" content="#F6F4EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1427" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://tripcapsule.github.io/delete-account/es.html">
+<link rel="alternate" hreflang="ko" href="https://tripcapsule.github.io/delete-account/">
+<link rel="alternate" hreflang="en" href="https://tripcapsule.github.io/delete-account/en.html">
+<link rel="alternate" hreflang="ja" href="https://tripcapsule.github.io/delete-account/ja.html">
+<link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.github.io/delete-account/zh.html">
+<link rel="alternate" hreflang="es" href="https://tripcapsule.github.io/delete-account/es.html">
+<link rel="alternate" hreflang="vi" href="https://tripcapsule.github.io/delete-account/vi.html">
+<link rel="icon" href="../assets/icon-180.png">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-<header class="bar"><a class="brand" href="../">TripCapsule · 트립캡슐</a></header>
+<header class="bar"><div class="bar-inner"><a class="brand" href="../es/"><img src="../assets/icon-180.png" alt="" width="28" height="28">TripCapsule</a></div></header>
 <main class="doc">
-<nav class="langs" aria-label="Language"><a href="./" hreflang="ko">한국어</a> · <a href="en.html" hreflang="en">English</a> · <a href="ja.html" hreflang="ja">日本語</a> · <a href="zh.html" hreflang="zh-Hant">繁體中文</a> · <span aria-current="page">Español</span> · <a href="vi.html" hreflang="vi">Tiếng Việt</a></nav>
+<nav class="langs" aria-label="Language"><a href="./" hreflang="ko">한국어</a> · <a href="en.html" hreflang="en">English</a> · <a href="ja.html" hreflang="ja">日本語</a> · <a href="zh.html" hreflang="zh-TW" lang="zh-Hant">繁體中文</a> · <span aria-current="page">Español</span> · <a href="vi.html" hreflang="vi">Tiếng Việt</a></nav>
 
 <h1>Eliminar tu cuenta de TripCapsule</h1>
 <p>App: TripCapsule (트립캡슐)<br>
@@ -24,7 +34,7 @@ Desarrollador: TripCapsule</p>
 <h2 id="in-app">Eliminarla en la app</h2>
 <ol>
 <li>Abre la app TripCapsule e inicia sesión.</li>
-<li>En la lista de viajes, toca el botón del engranaje (<strong>Ajustes</strong>) arriba a la derecha.</li>
+<li>En la pantalla principal (<strong>Mis cápsulas</strong>), toca el botón del engranaje (<strong>Ajustes</strong>) arriba a la derecha.</li>
 <li>Al final de Ajustes, toca <strong>Eliminar cuenta</strong>.</li>
 <li>Lee el aviso "<strong>¿Eliminar tu cuenta?</strong>" y toca <strong>Eliminar cuenta</strong>.</li>
 </ol>
@@ -53,7 +63,7 @@ Desarrollador: TripCapsule</p>
 <li>Tu nombre que quedaba en los viajes que ya habías dejado</li>
 <li>Los registros de bloqueo, de consentimiento de ubicación y de confirmación de edad</li>
 <li>Los tokens de notificación, la configuración de notificaciones, los registros de prevención de abusos y los registros de restricción de subidas</li>
-<li>Si iniciaste sesión con Apple, Kakao o LINE, pedimos a cada servicio que desconecte la App (revocación del token de Apple, desvinculación de Kakao, revocación del token de LINE). La eliminación continúa aunque la solicitud falle</li>
+<li>Si iniciaste sesión con Apple, Kakao o LINE, pedimos a cada servicio que desconecte TripCapsule (revocación del token de Apple, desvinculación de Kakao, revocación del token de LINE). La eliminación continúa aunque la solicitud falle</li>
 <li>Los registros de uso y comunicación de datos de ubicación (registros de que la ubicación de una foto o un video se guardó y quedó visible para los miembros del viaje)</li>
 <li>Los registros de avisos de ubicación compartida y de consulta del historial de ubicación compartida</li>
 <li>La ubicación de los gastos que registraste (los gastos compartidos en sí se conservan en los registros de liquidación de los demás miembros, como se indica abajo)</li>
@@ -72,10 +82,11 @@ Desarrollador: TripCapsule</p>
 <tr><td>Informes de errores y cierres inesperados de la app (Sentry)</td><td>Se recopilan sin vincularlos a tu cuenta, por lo que no pueden eliminarse junto con ella. No contienen nombres, correos, fotos ni ubicaciones.</td><td>Se eliminan en un plazo de 90 días desde su recopilación</td></tr>
 <tr><td>Registros de ubicación de otros miembros</td><td>Si pudiste ver la ubicación de una foto o un video de otro miembro, tu nombre tal como era en ese momento queda como destinatario en los registros de ese miembro. No se elimina al eliminar tu cuenta.</td><td>6 meses desde la fecha del registro</td></tr>
 <tr><td>Copias de seguridad de la base de datos (cifradas)</td><td>Las copias semanales para recuperación ante fallos creadas antes de eliminar tu cuenta todavía contienen la información eliminada. Solo el operador puede descifrarlas y no se usan para nada más que la recuperación. Los archivos de fotos, videos y documentos no se incluyen en las copias.</td><td>28 días desde la fecha de la copia (como máximo 28 días desde la eliminación)</td></tr>
-<tr><td>Registros de gestión de denuncias</td><td>Se conservan aunque se eliminen la foto o la cuenta denunciadas.</td><td>Un año desde que el operador las gestiona</td></tr>
+<tr><td>Registros de gestión de reportes</td><td>Se conservan aunque se eliminen la foto o la cuenta reportadas.</td><td>Un año desde que el operador las gestiona</td></tr>
 </tbody>
 </table></div>
 <p class="muted">Consulta los detalles en <a href="../privacy/es.html#sec-3">Política de privacidad, 3. Conservación y eliminación</a>. Para eliminar solo fotos, gastos o viajes sin eliminar tu cuenta, elimínalos en la app.</p>
 </main>
+<footer class="doc-foot"><div class="doc-foot-inner"><ul><li><a href="../privacy/es.html">Política de privacidad</a></li><li><a href="../terms/es.html">Términos del servicio</a></li><li><a href="../location/es.html">Términos del servicio de ubicación</a></li><li><a href="../es/#support">Contacto</a></li><li><a href="../tokushoho/" lang="ja">特定商取引法に基づく表記</a></li></ul><p><a href="../es/">Inicio de TripCapsule</a> · © 2026 TripCapsule</p></div></footer>
 </body>
 </html>

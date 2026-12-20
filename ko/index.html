@@ -1,0 +1,163 @@
+<!doctype html>
+<!--
+  트립캡슐 첫 화면 ko 판(/ko/). 이 파일은 site/build_home.py 가 만든다. 직접 고치지 말고 생성기를 고친다.
+  여행 이야기 엔딩 이미지 · App Store 지원 URL · Google OAuth 홈페이지가 이 첫 화면을 가리킨다. 외부 스크립트 · 글꼴 · 추적 코드 없음.
+-->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#F6F4EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1427" media="(prefers-color-scheme: dark)">
+<title>트립캡슐 — 일행과 함께 채우는 여행 앨범</title>
+<meta name="description" content="같이 간 사람들의 여행 사진을 한곳에 모으고, 여행이 끝나면 캡슐에 담아요. 해마다 그 주에 다시 열려요. 지도 · 정산 · 여행 이야기까지.">
+<link rel="canonical" href="https://tripcapsule.github.io/ko/">
+<link rel="alternate" hreflang="ko" href="https://tripcapsule.github.io/ko/">
+<link rel="alternate" hreflang="en" href="https://tripcapsule.github.io/en/">
+<link rel="alternate" hreflang="ja" href="https://tripcapsule.github.io/ja/">
+<link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.github.io/zh/">
+<link rel="alternate" hreflang="es" href="https://tripcapsule.github.io/es/">
+<link rel="alternate" hreflang="vi" href="https://tripcapsule.github.io/vi/">
+<link rel="alternate" hreflang="x-default" href="https://tripcapsule.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TripCapsule">
+<meta property="og:title" content="트립캡슐 — 일행과 함께 채우는 여행 앨범">
+<meta property="og:description" content="같이 간 사람들의 여행 사진을 한곳에 모으고, 여행이 끝나면 캡슐에 담아요. 해마다 그 주에 다시 열려요. 지도 · 정산 · 여행 이야기까지.">
+<meta property="og:url" content="https://tripcapsule.github.io/ko/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://tripcapsule.github.io/assets/og.png?v=3">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="트립캡슐 앱 아이콘과 여행 사진 카드">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6841861636">
+<link rel="icon" href="../assets/icon-180.png">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../assets/home.css">
+<script>
+  // 휴대폰에서는 그 기기의 배지 하나만 보인다(데스크톱은 둘 다). 스크립트가 없으면 둘 다 보인다.
+  (function () {
+    var u = navigator.userAgent || "", c = document.documentElement;
+    if (/Android/i.test(u)) c.className += " os-android";
+    else if (/iPhone|iPad|iPod/i.test(u) || (/Macintosh/i.test(u) && navigator.maxTouchPoints > 1)) c.className += " os-ios";
+    // 스크롤 연출(assets/home.js). 첫 그리기 전에 motion 을 달아야 숨김 → 등장이 깜빡이지 않는다.
+    // 움직임 줄이기 · IntersectionObserver 없음 · 스크립트 꺼짐이면 달지 않아 내용이 바로 보인다.
+    // home.js 가 2.5초 안에 돌지 못하면(내려받기 실패) motion 을 떼어 숨긴 내용을 되살린다.
+    var rm = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!rm && "IntersectionObserver" in window) {
+      c.className += " motion";
+      setTimeout(function () { if (!window.TC_MOTION) c.className = c.className.replace(/\bmotion\b/, ""); }, 2500);
+    }
+  })();
+</script>
+<script src="../assets/home.js" defer></script>
+</head>
+<body class="home">
+<header class="top">
+  <div class="container">
+    <a class="brand" href="./"><img src="../assets/icon-180.png" alt="" width="32" height="32">트립캡슐</a>
+    <details class="lang">
+      <summary aria-label="언어"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>한국어</span></summary>
+      <ul><li><a href="../ko/" hreflang="ko" lang="ko" aria-current="page">한국어</a></li><li><a href="../en/" hreflang="en" lang="en">English</a></li><li><a href="../ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="../zh/" hreflang="zh-TW" lang="zh-Hant">繁體中文</a></li><li><a href="../es/" hreflang="es" lang="es">Español</a></li><li><a href="../vi/" hreflang="vi" lang="vi">Tiếng Việt</a></li></ul>
+    </details>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="container">
+      <div>
+        <p class="eyebrow rv">여행 하나, 캡슐 하나</p>
+        <h1 class="rv">일행과 함께 채우는<br>여행 앨범</h1>
+        <p class="lead rv">같이 간 사람들의 사진을 한곳에 모으고, 여행이 끝나면 캡슐에 담아요. 해마다 그 주가 오면 다시 열려요.</p>
+        <div class="rv"><div class="badges"><a class="badge badge-as" href="https://apps.apple.com/app/id6841861636" rel="noopener"><img class="as" src="../assets/badges/apple_ko-kr.svg" alt="App Store에서 다운로드 하기" width="156" height="48"></a><a class="badge badge-gp" href="https://play.google.com/store/apps/details?id=com.existence.tripcapsule&amp;referrer=utm_source%3Dweb" rel="noopener"><img class="gp" src="../assets/badges/gp_ko.png" alt="Google Play에서 다운로드" width="160" height="62"></a></div></div>
+      </div>
+      <div class="hero-visual rv rise"><figure class="device" data-shot="01_home" role="img" aria-label="내 캡슐 화면: 지금 채우는 중인 여행 캡슐과 날짜별 사진"><div class="screen"><div class="sk" aria-hidden="true"><i class="t1"></i><i class="t3"></i><div class="cover"><span class="pill"></span></div><div class="row"><i class="av c2"></i><i class="av c3"></i><i class="av c4"></i><i class="t3"></i></div><div class="grid"><i class="c2"></i><i class="c5"></i><i class="c3"></i><i class="c4"></i><i class="c6"></i><i class="c1"></i></div><div class="card"><i class="t2"></i><i class="t3"></i></div></div></div></figure></div>
+    </div>
+  </section>
+
+  <section class="section" id="capsule">
+    <div class="container capsule">
+      <div>
+        <p class="sec-eyebrow rv">캡슐의 시간</p>
+        <h2 class="sec-title rv">여행은 끝나도,<br>앨범은 계속돼요</h2>
+        <p class="sec-lead rv">여행마다 캡슐이 하나씩 생겨요. 일행이 함께 채우고, 때가 되면 닫히고, 해마다 다시 열려요.</p>
+        <ol class="steps"><li class="rv"><h3>함께 채우기<span class="when">끝난 뒤 30일까지</span></h3><p>여행 중에도, 다녀와서도 일행 모두가 사진을 올려요.</p><div class="peek rv rise"><figure class="device" data-shot="08_filling" role="img" aria-label="채우는 중인 캡슐: 일행 사진이 채워지는 격자와 닫힐 때까지 남은 날"><div class="screen"><div class="sk" aria-hidden="true"><div class="row"><i class="t1"></i><span class="due"><b></b><i></i></span></div><i class="t3"></i><div class="row"><i class="av c2"></i><i class="av c3"></i><i class="av c4"></i><i class="av c1"></i></div><div class="grid"><i class="c1"></i><i class="c2"></i><i class="c3"></i><i class="c4"></i><i class="c5"></i><i class="c6"></i><i class="c3 grow"></i><i class="c1 grow"></i><i class="c6 grow"></i><i class="empty"></i><i class="empty"></i><i class="empty"></i></div><div class="card"><div class="row"><i class="av c3"></i><i class="t2"></i></div></div><i class="btn"></i></div></div></figure></div></li><li class="rv"><h3>닫힘<span class="when">자동으로</span></h3><p>30일이 지나면 캡슐이 저절로 닫혀요. 그 전에 직접 담을 수도 있어요.</p><div class="peek rv rise"><figure class="device" data-shot="09_sealed" role="img" aria-label="닫힌 캡슐: 자물쇠가 걸린 캡슐 표지"><div class="screen"><div class="sk" aria-hidden="true"><i class="t3"></i><i class="t1"></i><div class="seal"><div class="seal-in"><span class="lock"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V7.8a3.5 3.5 0 0 1 7 0v2.7"/></svg></span></div></div><div class="months"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div><div class="card"><div class="row"><i class="av c1"></i><i class="t2"></i></div><div class="row"><i class="av c3"></i><i class="t3"></i></div></div><div class="grid dim"><i class="c2"></i><i class="c5"></i><i class="c3"></i><i class="c6"></i><i class="c1"></i><i class="c4"></i></div></div></div></figure></div></li><li class="rv"><h3>다시 열림<span class="when">해마다 그 주에</span></h3><p>해마다 그 여행의 주가 돌아오면 그때 사진을 다시 보여 드려요.</p><div class="peek rv rise"><figure class="device" data-shot="06_reopen" role="img" aria-label="다시 열린 캡슐: 1년 전 오늘의 여행 사진"><div class="screen"><div class="sk" aria-hidden="true"><i class="t3"></i><i class="t1"></i><div class="cover" style="background:#C9D4DE"></div><div class="chips"><i></i><i></i><i></i></div><div class="grid"><i class="c5"></i><i class="c1"></i><i class="c3"></i><i class="c6"></i><i class="c4"></i><i class="c2"></i></div></div></div></figure></div></li></ol>
+        <p class="callout rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.1"/></svg><span>캡슐에 담은 뒤에도 사진과 지출은 계속 추가할 수 있어요.</span></p>
+      </div>
+      <div class="capsule-visual"><figure class="device stage" data-active="2"><div class="screen"><div class="frame f0" data-shot="08_filling" role="img" aria-label="채우는 중인 캡슐: 일행 사진이 채워지는 격자와 닫힐 때까지 남은 날"><div class="sk" aria-hidden="true"><div class="row"><i class="t1"></i><span class="due"><b></b><i></i></span></div><i class="t3"></i><div class="row"><i class="av c2"></i><i class="av c3"></i><i class="av c4"></i><i class="av c1"></i></div><div class="grid"><i class="c1"></i><i class="c2"></i><i class="c3"></i><i class="c4"></i><i class="c5"></i><i class="c6"></i><i class="c3 grow"></i><i class="c1 grow"></i><i class="c6 grow"></i><i class="empty"></i><i class="empty"></i><i class="empty"></i></div><div class="card"><div class="row"><i class="av c3"></i><i class="t2"></i></div></div><i class="btn"></i></div></div><div class="frame f1" data-shot="09_sealed" role="img" aria-label="닫힌 캡슐: 자물쇠가 걸린 캡슐 표지"><div class="sk" aria-hidden="true"><i class="t3"></i><i class="t1"></i><div class="seal"><div class="seal-in"><span class="lock"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V7.8a3.5 3.5 0 0 1 7 0v2.7"/></svg></span></div></div><div class="months"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div><div class="card"><div class="row"><i class="av c1"></i><i class="t2"></i></div><div class="row"><i class="av c3"></i><i class="t3"></i></div></div><div class="grid dim"><i class="c2"></i><i class="c5"></i><i class="c3"></i><i class="c6"></i><i class="c1"></i><i class="c4"></i></div></div></div><div class="frame f2" data-shot="06_reopen" role="img" aria-label="다시 열린 캡슐: 1년 전 오늘의 여행 사진"><div class="sk" aria-hidden="true"><i class="t3"></i><i class="t1"></i><div class="cover" style="background:#C9D4DE"></div><div class="chips"><i></i><i></i><i></i></div><div class="grid"><i class="c5"></i><i class="c1"></i><i class="c3"></i><i class="c6"></i><i class="c4"></i><i class="c2"></i></div></div></div></div></figure></div>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="container">
+      <p class="sec-eyebrow rv">기능</p>
+      <h2 class="sec-title rv">사진부터 정산까지,<br>여행 하나에 앱 하나</h2>
+      <div class="features"><article class="feature"><div class="feature-text rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="3" width="14" height="14" rx="2.5"/><path d="M17 21H5.5A2.5 2.5 0 0 1 3 18.5V7"/><path d="M7 14l3.5-3.5 2.5 2.5 2-2 4 4"/><circle cx="16" cy="7.5" r="1.3"/></svg></span><h3>일행 사진이 한 앨범에</h3><p>각자 찍은 사진이 날짜 · 장소별로 저절로 정리돼요. 일정과 여행 자료도 같은 곳에 모아 둘 수 있어요.</p></div><figure class="device rv rise" data-shot="02_album" role="img" aria-label="여행 사진 화면: 일행 사진이 날짜 · 장소별로 묶여 있다"><div class="screen"><div class="sk" aria-hidden="true"><i class="t1"></i><div class="tabs"><i></i><i></i><i></i><i></i></div><i class="t3"></i><div class="grid"><i class="c1"></i><i class="c2"></i><i class="c3"></i><i class="c5"></i><i class="c6"></i><i class="c4"></i></div><i class="t3"></i><div class="grid"><i class="c3"></i><i class="c4"></i><i class="c1"></i><i class="c6"></i><i class="c5"></i><i class="c2"></i></div></div></div></figure></article><article class="feature"><div class="feature-text rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><path d="M14 17l2 2 4-4.5"/></svg></span><h3>여행 기간 사진만 골라 올려요</h3><p>여행 날짜에 찍은 사진을 찾아 주고, 비슷한 사진 중에서는 한 장만 추천해요.</p></div><figure class="device rv rise" data-shot="03_picker" role="img" aria-label="사진 고르기 화면: 여행 기간 사진 중 추천된 사진에 체크 표시"><div class="screen"><div class="sk" aria-hidden="true"><i class="t1"></i><i class="t2"></i><div class="grid"><i class="c1 chk"></i><i class="c2"></i><i class="c3 chk"></i><i class="c5 off"></i><i class="c4 chk"></i><i class="c6"></i><i class="c2 chk"></i><i class="c1 off"></i><i class="c3"></i><i class="c6 chk"></i><i class="c5"></i><i class="c4 off"></i><i class="c1"></i><i class="c3 chk"></i><i class="c2"></i></div><i class="btn"></i></div></div></figure></article><article class="feature"><div class="feature-text rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg></span><h3>다닌 길을 지도로</h3><p>사진 찍은 곳마다 핀이 꽂혀 여행 경로가 한눈에 보여요. 위치는 동의한 뒤에만 써요.</p></div><figure class="device rv rise" data-shot="04_map" role="img" aria-label="지도 화면: 사진 찍은 곳마다 핀과 이동 경로"><div class="screen"><div class="sk" aria-hidden="true"><i class="t1"></i><div class="tabs"><i></i><i></i><i></i><i></i></div><div class="map"><svg viewBox="0 0 200 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><mask id="route-mask" maskUnits="userSpaceOnUse" x="-20" y="-20" width="240" height="360"><path class="route-draw" d="M40 270 C60 220 70 200 100 180 S150 140 140 90 S120 50 160 30" pathLength="1" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-dasharray="1 1"/></mask></defs><path d="M-10 90 L210 60 M-10 210 L210 250 M60 -10 L90 330 M150 -10 L130 330" stroke="#fff" stroke-width="7"/><path d="M20 40 Q40 30 60 40 L60 80 L20 80Z M120 120 h50 v40 h-50Z" fill="#D8DECF"/><path d="M40 270 C60 220 70 200 100 180 S150 140 140 90 S120 50 160 30" mask="url(#route-mask)" fill="none" stroke="#13244F" stroke-width="3" stroke-dasharray="6 6" stroke-linecap="round"/><g fill="#1E47C8" stroke="#fff" stroke-width="3"><circle class="pin" cx="40" cy="270" r="8"/><circle class="pin" cx="100" cy="180" r="8"/><circle class="pin" cx="140" cy="95" r="8"/><circle class="pin" cx="160" cy="30" r="8"/></g></svg></div><div class="card"><div class="row"><i class="av c1"></i><i class="t2"></i></div></div></div></div></figure></article><article class="feature"><div class="feature-text rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span><h3>정산까지 한 번에</h3><p>누가 누구에게 얼마를 보내면 되는지 바로 계산해요. 여러 통화로 쓴 지출도 함께 정리해요.</p></div><figure class="device rv rise" data-shot="05_settle" role="img" aria-label="정산 화면: 누가 누구에게 얼마를 보내면 되는지"><div class="screen"><div class="sk" aria-hidden="true"><i class="t1"></i><div class="tabs"><i></i><i></i><i></i><i></i></div><div class="card"><i class="t3"></i><div class="row"><i class="av c1"></i><i class="t3"></i><i class="amt"></i></div><div class="row"><i class="av c3"></i><i class="t3"></i><i class="amt"></i></div></div><div class="card"><div class="row"><i class="av c2"></i><i class="t2"></i></div><div class="row"><i class="av c4"></i><i class="t2"></i></div><div class="row"><i class="av c6"></i><i class="t2"></i></div></div><i class="btn"></i></div></div></figure></article><article class="feature"><div class="feature-text rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8 6.5h2.5M11.5 6.5H14M15 6.5h1"/><path d="M5 16l4-4 3 3 2-2 5 5"/></svg></span><h3>끝나면 한 편의 이야기로</h3><p>여행을 한 장씩 넘겨 보는 이야기로 만들고, 이미지로 저장해 단체방에 보낼 수 있어요.</p></div><figure class="device rv rise" data-shot="07_story" role="img" aria-label="여행 이야기 화면: 사진으로 넘겨 보는 여행 기록"><div class="screen"><div class="sk" aria-hidden="true"><div class="story"><div class="bars"><b></b><b></b><b></b><b></b></div><div class="cap"><i></i><i></i></div></div></div></div></figure></article></div>
+    </div>
+  </section>
+
+  <section class="section" id="invite">
+    <div class="container">
+      <div class="invite rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></span><div><h2>링크 하나로 일행 초대</h2><p>받은 사람은 앱을 설치하고 초대 코드만 붙여 넣으면 돼요. 앱을 쓰지 않는 일행은 이름만 등록해 정산에 넣을 수 있어요.</p></div></div>
+    </div>
+  </section>
+
+  <section class="section" id="pricing">
+    <div class="container">
+      <p class="sec-eyebrow rv">요금</p>
+      <h2 class="sec-title rv">무료로 시작하고,<br>필요할 때만 패스</h2>
+      <div class="plans">
+        <article class="plan rv">
+          <h3 class="price">무료</h3>
+          <p class="meta">여행마다</p>
+          <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>사진 150장</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>더 필요하면 직접 고를 때만 광고를 보고 5장씩, 여행마다 최대 10번(+50장)</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>앱을 쓰는 동안 광고가 저절로 뜨지 않아요</span></li></ul>
+        </article>
+        <article class="plan pass rv">
+          <span class="tag">여행 하나에 한 번</span>
+          <h3>여행 패스</h3>
+          <p class="price">3,900원</p>
+          <p class="meta">이 여행 1회 결제 · 자동 갱신 없음</p>
+          <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>일행 합계 사진 1,500장</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>15초 영상 50개</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>한 명이 사면 일행 모두 써요</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>광고 없음</span></li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="trust">
+    <div class="container">
+      <p class="sec-eyebrow rv">안심하고 쓰도록</p>
+      <h2 class="sec-title rv">내 사진은 내 일행에게만</h2>
+      <ul class="trust"><li class="rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18.5 14a6.5 6.5 0 0 1 3 6"/></svg></span><div><h3>사진은 여행 멤버에게만</h3><p>여행에 참여한 멤버만 사진을 볼 수 있어요.</p></div></li><li class="rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><path d="M9.5 10l1.8 1.8 3.2-3.4"/></svg></span><div><h3>위치는 동의한 뒤에만</h3><p>촬영 위치는 동의한 뒤에만 지도에 쓰고, 설정에서 언제든 끌 수 있어요.</p></div></li><li class="rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2.5"/><path d="M10.5 8v4l3.5-2z"/><path d="M8 20h8"/></svg></span><div><h3>광고는 직접 고를 때만</h3><p>맞춤 광고를 요청하지 않고, 광고성 알림도 보내지 않아요.</p></div></li></ul>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container faq-wrap">
+      <h2 class="sec-title rv">자주 묻는 질문</h2>
+      <div class="faq"><details class="rv"><summary>일행 모두 앱을 설치해야 하나요?</summary><div class="a"><p>사진을 올리려면 앱이 필요해요. 앱을 쓰지 않는 일행은 이름만 등록해 정산에 넣을 수 있어요.</p></div></details><details class="rv"><summary>이미 다녀온 여행도 만들 수 있나요?</summary><div class="a"><p>네. 날짜만 고르면 그 기간에 찍은 사진을 찾아 드려요.</p></div></details><details class="rv"><summary>캡슐이 닫히면 사진이 사라지나요?</summary><div class="a"><p>아니요. 닫힌 뒤에도 사진은 그대로 볼 수 있고, 사진과 지출도 계속 추가할 수 있어요. 다만 멤버 누구도 5년 동안 열지 않은 무료 여행은 90일 전에 알린 뒤 정리될 수 있어요(<a href="../terms/ko.html#sec-5">이용약관 5절</a>). 여행 패스를 산 여행은 정리하지 않아요.</p></div></details><details class="rv"><summary>무료로 어디까지 쓸 수 있나요?</summary><div class="a"><p>여행마다 사진 150장까지 무료예요. 더 필요하면 광고를 직접 골라 볼 때마다 5장씩, 여행마다 최대 10번 늘릴 수 있어요. 사진을 더 많이 올리거나 15초 영상을 남기려면 여행 패스(3,900원, 1회 결제)를 쓰면 돼요.</p></div></details><details class="rv"><summary>어떤 계정으로 로그인하나요?</summary><div class="a"><p>Google · Apple · 카카오 · LINE 계정으로 로그인해요. 만 14세 이상만 가입할 수 있어요. Google 로그인으로 받는 이름 · 이메일은 계정을 확인하는 데만 쓰며, 연락처 · 사진 · 드라이브 · 캘린더에는 접근하지 않아요. 자세한 내용은 <a href="../privacy/ko.html#sec-1-1">개인정보처리방침</a>에 있어요.</p></div></details><details class="rv"><summary>계정을 지우려면 어떻게 하나요?</summary><div class="a"><p>앱의 설정 &gt; 계정 삭제에서 바로 지울 수 있어요. 앱을 쓸 수 없다면 <a href="../delete-account/">계정 삭제 안내</a>에 따라 메일로 요청해 주세요.</p></div></details></div>
+    </div>
+  </section>
+
+  <section class="section" id="support">
+    <div class="container">
+      <div class="support rv">
+        <h2>문의</h2>
+        <a class="mail" href="mailto:existence.developer@gmail.com?subject=%5BTripCapsule%5D%20"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7l8 6 8-6"/></svg><span>메일 보내기</span></a>
+        <div><p>궁금한 점이나 불편한 점은 메일로 보내 주세요.</p><p class="addr">existence.developer@gmail.com</p><p>메일 제목에 [TripCapsule]을 붙여 주세요.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="foot">
+  <div class="container">
+    <ul class="policies"><li><a href="../privacy/ko.html">개인정보처리방침</a></li><li><a href="../terms/ko.html">이용약관</a></li><li><a href="../location/ko.html">위치기반서비스 이용약관</a></li><li><a href="../delete-account/">계정 삭제</a></li><li><a href="../terms/ko.html#sec-12">판매자 정보</a></li><li><a href="../tokushoho/" lang="ja">特定商取引法に基づく表記</a></li></ul>
+    <p class="langs-line" aria-label="다른 언어"><span aria-current="page" lang="ko">한국어</span> <a href="../en/" hreflang="en" lang="en">English</a> <a href="../ja/" hreflang="ja" lang="ja">日本語</a> <a href="../zh/" hreflang="zh-TW" lang="zh-Hant">繁體中文</a> <a href="../es/" hreflang="es" lang="es">Español</a> <a href="../vi/" hreflang="vi" lang="vi">Tiếng Việt</a></p>
+    <p class="tm" lang="en">Apple and the Apple logo are trademarks of Apple Inc. App Store is a service mark of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.</p>
+    <p class="copy">© 2026 TripCapsule</p>
+  </div>
+</footer>
+</body>
+</html>

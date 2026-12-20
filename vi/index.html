@@ -1,0 +1,163 @@
+<!doctype html>
+<!--
+  트립캡슐 첫 화면 vi 판(/vi/). 이 파일은 site/build_home.py 가 만든다. 직접 고치지 말고 생성기를 고친다.
+  여행 이야기 엔딩 이미지 · App Store 지원 URL · Google OAuth 홈페이지가 이 첫 화면을 가리킨다. 외부 스크립트 · 글꼴 · 추적 코드 없음.
+-->
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#F6F4EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1427" media="(prefers-color-scheme: dark)">
+<title>TripCapsule — Album chuyến đi cả nhóm cùng góp</title>
+<meta name="description" content="Gom ảnh của mọi người đi cùng vào một album. Khi chuyến đi kết thúc, album được cất vào hộp thời gian và mỗi năm lại mở ra đúng tuần đó. Có bản đồ, chia tiền và câu chuyện chuyến đi.">
+<link rel="canonical" href="https://tripcapsule.github.io/vi/">
+<link rel="alternate" hreflang="ko" href="https://tripcapsule.github.io/ko/">
+<link rel="alternate" hreflang="en" href="https://tripcapsule.github.io/en/">
+<link rel="alternate" hreflang="ja" href="https://tripcapsule.github.io/ja/">
+<link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.github.io/zh/">
+<link rel="alternate" hreflang="es" href="https://tripcapsule.github.io/es/">
+<link rel="alternate" hreflang="vi" href="https://tripcapsule.github.io/vi/">
+<link rel="alternate" hreflang="x-default" href="https://tripcapsule.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TripCapsule">
+<meta property="og:title" content="TripCapsule — Album chuyến đi cả nhóm cùng góp">
+<meta property="og:description" content="Gom ảnh của mọi người đi cùng vào một album. Khi chuyến đi kết thúc, album được cất vào hộp thời gian và mỗi năm lại mở ra đúng tuần đó. Có bản đồ, chia tiền và câu chuyện chuyến đi.">
+<meta property="og:url" content="https://tripcapsule.github.io/vi/">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:image" content="https://tripcapsule.github.io/assets/og.png?v=3">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Biểu tượng ứng dụng TripCapsule với các thẻ ảnh chuyến đi">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6841861636">
+<link rel="icon" href="../assets/icon-180.png">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../assets/home.css">
+<script>
+  // 휴대폰에서는 그 기기의 배지 하나만 보인다(데스크톱은 둘 다). 스크립트가 없으면 둘 다 보인다.
+  (function () {
+    var u = navigator.userAgent || "", c = document.documentElement;
+    if (/Android/i.test(u)) c.className += " os-android";
+    else if (/iPhone|iPad|iPod/i.test(u) || (/Macintosh/i.test(u) && navigator.maxTouchPoints > 1)) c.className += " os-ios";
+    // 스크롤 연출(assets/home.js). 첫 그리기 전에 motion 을 달아야 숨김 → 등장이 깜빡이지 않는다.
+    // 움직임 줄이기 · IntersectionObserver 없음 · 스크립트 꺼짐이면 달지 않아 내용이 바로 보인다.
+    // home.js 가 2.5초 안에 돌지 못하면(내려받기 실패) motion 을 떼어 숨긴 내용을 되살린다.
+    var rm = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!rm && "IntersectionObserver" in window) {
+      c.className += " motion";
+      setTimeout(function () { if (!window.TC_MOTION) c.className = c.className.replace(/\bmotion\b/, ""); }, 2500);
+    }
+  })();
+</script>
+<script src="../assets/home.js" defer></script>
+</head>
+<body class="home">
+<header class="top">
+  <div class="container">
+    <a class="brand" href="./"><img src="../assets/icon-180.png" alt="" width="32" height="32">TripCapsule</a>
+    <details class="lang">
+      <summary aria-label="Ngôn ngữ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>Tiếng Việt</span></summary>
+      <ul><li><a href="../ko/" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/" hreflang="en" lang="en">English</a></li><li><a href="../ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="../zh/" hreflang="zh-TW" lang="zh-Hant">繁體中文</a></li><li><a href="../es/" hreflang="es" lang="es">Español</a></li><li><a href="../vi/" hreflang="vi" lang="vi" aria-current="page">Tiếng Việt</a></li></ul>
+    </details>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="container">
+      <div>
+        <p class="eyebrow rv">Mỗi chuyến đi, một hộp thời gian</p>
+        <h1 class="rv">Album chuyến đi<br>cả nhóm cùng góp</h1>
+        <p class="lead rv">Gom ảnh của mọi người đi cùng về một chỗ. Khi chuyến đi kết thúc, album được cất vào hộp thời gian, và mỗi năm, đúng tuần đó, hộp lại mở ra.</p>
+        <div class="rv"><div class="badges"><a class="badge badge-as" href="https://apps.apple.com/app/id6841861636" rel="noopener"><img class="as" src="../assets/badges/apple_en-us.svg" alt="Download on the App Store" width="144" height="48"></a><a class="badge badge-gp" href="https://play.google.com/store/apps/details?id=com.existence.tripcapsule&amp;referrer=utm_source%3Dweb" rel="noopener"><img class="gp en" src="../assets/badges/gp_en.png" alt="Get it on Google Play" width="183" height="71"></a></div></div>
+      </div>
+      <div class="hero-visual rv rise"><figure class="device" data-shot="01_home" role="img" aria-label="Màn hình Hộp thời gian của tôi: hộp đang mở với ảnh theo ngày"><div class="screen"><div class="sk" aria-hidden="true"><i class="t1"></i><i class="t3"></i><div class="cover"><span class="pill"></span></div><div class="row"><i class="av c2"></i><i class="av c3"></i><i class="av c4"></i><i class="t3"></i></div><div class="grid"><i class="c2"></i><i class="c5"></i><i class="c3"></i><i class="c4"></i><i class="c6"></i><i class="c1"></i></div><div class="card"><i class="t2"></i><i class="t3"></i></div></div></div></figure></div>
+    </div>
+  </section>
+
+  <section class="section" id="capsule">
+    <div class="container capsule">
+      <div>
+        <p class="sec-eyebrow rv">Vòng đời của hộp thời gian</p>
+        <h2 class="sec-title rv">Chuyến đi kết thúc,<br>album thì không</h2>
+        <p class="sec-lead rv">Mỗi chuyến đi có một hộp thời gian riêng. Cả nhóm cùng góp ảnh, đến lúc thì hộp đóng lại, và mỗi năm lại mở ra.</p>
+        <ol class="steps"><li class="rv"><h3>Cùng góp ảnh<span class="when">Đến 30 ngày sau</span></h3><p>Cả nhóm thêm ảnh trong chuyến đi và cả sau khi về.</p><div class="peek rv rise"><figure class="device" data-shot="08_filling" role="img" aria-label="Hộp thời gian đang góp ảnh: ảnh của cả nhóm lấp đầy lưới, kèm số ngày còn lại trước khi đóng"><div class="screen"><div class="sk" aria-hidden="true"><div class="row"><i class="t1"></i><span class="due"><b></b><i></i></span></div><i class="t3"></i><div class="row"><i class="av c2"></i><i class="av c3"></i><i class="av c4"></i><i class="av c1"></i></div><div class="grid"><i class="c1"></i><i class="c2"></i><i class="c3"></i><i class="c4"></i><i class="c5"></i><i class="c6"></i><i class="c3 grow"></i><i class="c1 grow"></i><i class="c6 grow"></i><i class="empty"></i><i class="empty"></i><i class="empty"></i></div><div class="card"><div class="row"><i class="av c3"></i><i class="t2"></i></div></div><i class="btn"></i></div></div></figure></div></li><li class="rv"><h3>Đóng lại<span class="when">Tự động</span></h3><p>Sau 30 ngày, hộp thời gian tự đóng lại. Bạn cũng có thể đóng sớm hơn.</p><div class="peek rv rise"><figure class="device" data-shot="09_sealed" role="img" aria-label="Hộp thời gian đã đóng: bìa hộp có ổ khóa"><div class="screen"><div class="sk" aria-hidden="true"><i class="t3"></i><i class="t1"></i><div class="seal"><div class="seal-in"><span class="lock"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V7.8a3.5 3.5 0 0 1 7 0v2.7"/></svg></span></div></div><div class="months"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div><div class="card"><div class="row"><i class="av c1"></i><i class="t2"></i></div><div class="row"><i class="av c3"></i><i class="t3"></i></div></div><div class="grid dim"><i class="c2"></i><i class="c5"></i><i class="c3"></i><i class="c6"></i><i class="c1"></i><i class="c4"></i></div></div></div></figure></div></li><li class="rv"><h3>Mở lại<span class="when">Mỗi năm, đúng tuần đó</span></h3><p>Mỗi năm, khi tuần ấy trở lại, ảnh của chuyến đi sẽ quay về với bạn.</p><div class="peek rv rise"><figure class="device" data-shot="06_reopen" role="img" aria-label="Hộp thời gian mở lại: ảnh chuyến đi đúng ngày này năm trước"><div class="screen"><div class="sk" aria-hidden="true"><i class="t3"></i><i class="t1"></i><div class="cover" style="background:#C9D4DE"></div><div class="chips"><i></i><i></i><i></i></div><div class="grid"><i class="c5"></i><i class="c1"></i><i class="c3"></i><i class="c6"></i><i class="c4"></i><i class="c2"></i></div></div></div></figure></div></li></ol>
+        <p class="callout rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.1"/></svg><span>Sau khi đóng hộp, bạn vẫn có thể thêm ảnh và khoản chi.</span></p>
+      </div>
+      <div class="capsule-visual"><figure class="device stage" data-active="2"><div class="screen"><div class="frame f0" data-shot="08_filling" role="img" aria-label="Hộp thời gian đang góp ảnh: ảnh của cả nhóm lấp đầy lưới, kèm số ngày còn lại trước khi đóng"><div class="sk" aria-hidden="true"><div class="row"><i class="t1"></i><span class="due"><b></b><i></i></span></div><i class="t3"></i><div class="row"><i class="av c2"></i><i class="av c3"></i><i class="av c4"></i><i class="av c1"></i></div><div class="grid"><i class="c1"></i><i class="c2"></i><i class="c3"></i><i class="c4"></i><i class="c5"></i><i class="c6"></i><i class="c3 grow"></i><i class="c1 grow"></i><i class="c6 grow"></i><i class="empty"></i><i class="empty"></i><i class="empty"></i></div><div class="card"><div class="row"><i class="av c3"></i><i class="t2"></i></div></div><i class="btn"></i></div></div><div class="frame f1" data-shot="09_sealed" role="img" aria-label="Hộp thời gian đã đóng: bìa hộp có ổ khóa"><div class="sk" aria-hidden="true"><i class="t3"></i><i class="t1"></i><div class="seal"><div class="seal-in"><span class="lock"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V7.8a3.5 3.5 0 0 1 7 0v2.7"/></svg></span></div></div><div class="months"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div><div class="card"><div class="row"><i class="av c1"></i><i class="t2"></i></div><div class="row"><i class="av c3"></i><i class="t3"></i></div></div><div class="grid dim"><i class="c2"></i><i class="c5"></i><i class="c3"></i><i class="c6"></i><i class="c1"></i><i class="c4"></i></div></div></div><div class="frame f2" data-shot="06_reopen" role="img" aria-label="Hộp thời gian mở lại: ảnh chuyến đi đúng ngày này năm trước"><div class="sk" aria-hidden="true"><i class="t3"></i><i class="t1"></i><div class="cover" style="background:#C9D4DE"></div><div class="chips"><i></i><i></i><i></i></div><div class="grid"><i class="c5"></i><i class="c1"></i><i class="c3"></i><i class="c6"></i><i class="c4"></i><i class="c2"></i></div></div></div></div></figure></div>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="container">
+      <p class="sec-eyebrow rv">Tính năng</p>
+      <h2 class="sec-title rv">Từ ảnh đến chia tiền,<br>một chuyến đi, một ứng dụng</h2>
+      <div class="features"><article class="feature"><div class="feature-text rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="3" width="14" height="14" rx="2.5"/><path d="M17 21H5.5A2.5 2.5 0 0 1 3 18.5V7"/><path d="M7 14l3.5-3.5 2.5 2.5 2-2 4 4"/><circle cx="16" cy="7.5" r="1.3"/></svg></span><h3>Ảnh của cả nhóm trong một album</h3><p>Ảnh mỗi người chụp tự sắp xếp theo ngày và địa điểm. Lịch trình và tài liệu chuyến đi cũng ở cùng một chỗ.</p></div><figure class="device rv rise" data-shot="02_album" role="img" aria-label="Màn hình ảnh chuyến đi: ảnh của cả nhóm theo ngày và địa điểm"><div class="screen"><div class="sk" aria-hidden="true"><i class="t1"></i><div class="tabs"><i></i><i></i><i></i><i></i></div><i class="t3"></i><div class="grid"><i class="c1"></i><i class="c2"></i><i class="c3"></i><i class="c5"></i><i class="c6"></i><i class="c4"></i></div><i class="t3"></i><div class="grid"><i class="c3"></i><i class="c4"></i><i class="c1"></i><i class="c6"></i><i class="c5"></i><i class="c2"></i></div></div></div></figure></article><article class="feature"><div class="feature-text rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><path d="M14 17l2 2 4-4.5"/></svg></span><h3>Chỉ chọn ảnh trong chuyến đi</h3><p>Tìm ảnh chụp trong những ngày đi và chỉ gợi ý một tấm trong các ảnh giống nhau.</p></div><figure class="device rv rise" data-shot="03_picker" role="img" aria-label="Màn hình chọn ảnh: ảnh gợi ý trong những ngày đi đã được đánh dấu"><div class="screen"><div class="sk" aria-hidden="true"><i class="t1"></i><i class="t2"></i><div class="grid"><i class="c1 chk"></i><i class="c2"></i><i class="c3 chk"></i><i class="c5 off"></i><i class="c4 chk"></i><i class="c6"></i><i class="c2 chk"></i><i class="c1 off"></i><i class="c3"></i><i class="c6 chk"></i><i class="c5"></i><i class="c4 off"></i><i class="c1"></i><i class="c3 chk"></i><i class="c2"></i></div><i class="btn"></i></div></div></figure></article><article class="feature"><div class="feature-text rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg></span><h3>Hành trình trên bản đồ</h3><p>Mỗi nơi chụp ảnh là một ghim, cả lộ trình hiện ra trong nháy mắt. Vị trí chỉ được dùng khi bạn đồng ý.</p></div><figure class="device rv rise" data-shot="04_map" role="img" aria-label="Màn hình bản đồ: ghim tại mỗi nơi chụp ảnh và lộ trình"><div class="screen"><div class="sk" aria-hidden="true"><i class="t1"></i><div class="tabs"><i></i><i></i><i></i><i></i></div><div class="map"><svg viewBox="0 0 200 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><mask id="route-mask" maskUnits="userSpaceOnUse" x="-20" y="-20" width="240" height="360"><path class="route-draw" d="M40 270 C60 220 70 200 100 180 S150 140 140 90 S120 50 160 30" pathLength="1" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-dasharray="1 1"/></mask></defs><path d="M-10 90 L210 60 M-10 210 L210 250 M60 -10 L90 330 M150 -10 L130 330" stroke="#fff" stroke-width="7"/><path d="M20 40 Q40 30 60 40 L60 80 L20 80Z M120 120 h50 v40 h-50Z" fill="#D8DECF"/><path d="M40 270 C60 220 70 200 100 180 S150 140 140 90 S120 50 160 30" mask="url(#route-mask)" fill="none" stroke="#13244F" stroke-width="3" stroke-dasharray="6 6" stroke-linecap="round"/><g fill="#1E47C8" stroke="#fff" stroke-width="3"><circle class="pin" cx="40" cy="270" r="8"/><circle class="pin" cx="100" cy="180" r="8"/><circle class="pin" cx="140" cy="95" r="8"/><circle class="pin" cx="160" cy="30" r="8"/></g></svg></div><div class="card"><div class="row"><i class="av c1"></i><i class="t2"></i></div></div></div></div></figure></article><article class="feature"><div class="feature-text rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span><h3>Chia tiền xong trong một bước</h3><p>Biết ngay ai cần trả ai bao nhiêu, kể cả khi cả nhóm chi bằng nhiều loại tiền tệ.</p></div><figure class="device rv rise" data-shot="05_settle" role="img" aria-label="Màn hình chia tiền: ai cần trả ai bao nhiêu"><div class="screen"><div class="sk" aria-hidden="true"><i class="t1"></i><div class="tabs"><i></i><i></i><i></i><i></i></div><div class="card"><i class="t3"></i><div class="row"><i class="av c1"></i><i class="t3"></i><i class="amt"></i></div><div class="row"><i class="av c3"></i><i class="t3"></i><i class="amt"></i></div></div><div class="card"><div class="row"><i class="av c2"></i><i class="t2"></i></div><div class="row"><i class="av c4"></i><i class="t2"></i></div><div class="row"><i class="av c6"></i><i class="t2"></i></div></div><i class="btn"></i></div></div></figure></article><article class="feature"><div class="feature-text rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8 6.5h2.5M11.5 6.5H14M15 6.5h1"/><path d="M5 16l4-4 3 3 2-2 5 5"/></svg></span><h3>Kết thúc thành một câu chuyện</h3><p>Biến chuyến đi thành câu chuyện lướt xem, lưu thành ảnh và chia sẻ vào nhóm chat.</p></div><figure class="device rv rise" data-shot="07_story" role="img" aria-label="Màn hình câu chuyện: chuyến đi kể lại bằng ảnh lướt xem"><div class="screen"><div class="sk" aria-hidden="true"><div class="story"><div class="bars"><b></b><b></b><b></b><b></b></div><div class="cap"><i></i><i></i></div></div></div></div></figure></article></div>
+    </div>
+  </section>
+
+  <section class="section" id="invite">
+    <div class="container">
+      <div class="invite rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></span><div><h2>Mời cả nhóm bằng một liên kết</h2><p>Người nhận chỉ cần cài ứng dụng và dán mã mời. Người không dùng ứng dụng có thể được thêm bằng tên để vẫn được tính khi chia tiền.</p></div></div>
+    </div>
+  </section>
+
+  <section class="section" id="pricing">
+    <div class="container">
+      <p class="sec-eyebrow rv">Chi phí</p>
+      <h2 class="sec-title rv">Bắt đầu miễn phí,<br>cần thêm mới mua Trip Pass</h2>
+      <div class="plans">
+        <article class="plan rv">
+          <h3 class="price">Miễn phí</h3>
+          <p class="meta">Mỗi chuyến đi</p>
+          <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>150 ảnh</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Cần thêm? Chỉ khi bạn chọn xem quảng cáo: +5 ảnh mỗi lần, tối đa 10 lần mỗi chuyến đi (+50)</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Không có quảng cáo tự bật lên khi bạn dùng ứng dụng</span></li></ul>
+        </article>
+        <article class="plan pass rv">
+          <span class="tag">Một lần mỗi chuyến đi</span>
+          <h3>Trip Pass</h3>
+          <p class="price local">Giá theo khu vực, hiển thị trong cửa hàng ứng dụng</p>
+          <p class="meta">Trả một lần cho chuyến đi này · Không tự gia hạn</p>
+          <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>1.500 ảnh cho cả nhóm</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>50 video, mỗi video tối đa 15 giây</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Một người mua, cả nhóm cùng dùng</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Không quảng cáo</span></li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="trust">
+    <div class="container">
+      <p class="sec-eyebrow rv">Yên tâm sử dụng</p>
+      <h2 class="sec-title rv">Ảnh của bạn chỉ dành cho nhóm của bạn</h2>
+      <ul class="trust"><li class="rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18.5 14a6.5 6.5 0 0 1 3 6"/></svg></span><div><h3>Chỉ thành viên chuyến đi mới xem được ảnh</h3><p>Chỉ những thành viên đã tham gia chuyến đi mới xem được ảnh.</p></div></li><li class="rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><path d="M9.5 10l1.8 1.8 3.2-3.4"/></svg></span><div><h3>Vị trí chỉ khi bạn đồng ý</h3><p>Vị trí chụp ảnh chỉ hiện trên bản đồ khi bạn đồng ý, và có thể tắt bất cứ lúc nào trong Cài đặt.</p></div></li><li class="rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2.5"/><path d="M10.5 8v4l3.5-2z"/><path d="M8 20h8"/></svg></span><div><h3>Quảng cáo chỉ khi bạn chọn</h3><p>Chúng tôi không yêu cầu quảng cáo cá nhân hóa và không gửi thông báo quảng cáo.</p></div></li></ul>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container faq-wrap">
+      <h2 class="sec-title rv">Câu hỏi thường gặp</h2>
+      <div class="faq"><details class="rv"><summary>Mọi người trong nhóm đều phải cài ứng dụng sao?</summary><div class="a"><p>Để thêm ảnh thì cần ứng dụng. Người không dùng ứng dụng có thể được thêm bằng tên để vẫn được tính khi chia tiền.</p></div></details><details class="rv"><summary>Có thể tạo chuyến đi đã đi rồi không?</summary><div class="a"><p>Được. Chỉ cần chọn ngày, ứng dụng sẽ tìm ảnh bạn chụp trong khoảng thời gian đó.</p></div></details><details class="rv"><summary>Khi hộp thời gian đóng lại, ảnh có biến mất không?</summary><div class="a"><p>Không. Bạn vẫn xem được mọi thứ và vẫn có thể thêm ảnh, khoản chi. Riêng chuyến đi miễn phí mà không thành viên nào mở trong 5 năm có thể bị dọn dẹp, có thông báo trước 90 ngày (<a href="../terms/vi.html#sec-5">Điều khoản dịch vụ, mục 5</a>). Chuyến đi đã mua Trip Pass sẽ không bị dọn dẹp.</p></div></details><details class="rv"><summary>Miễn phí thì dùng được đến đâu?</summary><div class="a"><p>Mỗi chuyến đi được 150 ảnh miễn phí. Cần thêm thì mỗi lần bạn chọn xem quảng cáo sẽ được thêm 5 ảnh, tối đa 10 lần mỗi chuyến đi. Muốn thêm nhiều ảnh hơn hoặc lưu video 15 giây, hãy mua Trip Pass, trả một lần cho chuyến đi đó.</p></div></details><details class="rv"><summary>Đăng nhập bằng tài khoản nào?</summary><div class="a"><p>Bằng tài khoản Google, Apple, Kakao hoặc LINE. Bạn phải đủ 14 tuổi trở lên mới được đăng ký. Khi đăng nhập bằng Google, chúng tôi chỉ dùng tên và email để xác định tài khoản, không truy cập danh bạ, ảnh, Drive hay Lịch của bạn. Xem chi tiết trong <a href="../privacy/vi.html#sec-1-1">Chính sách quyền riêng tư</a>.</p></div></details><details class="rv"><summary>Làm sao để xóa tài khoản?</summary><div class="a"><p>Trong ứng dụng, vào Cài đặt &gt; Xóa tài khoản. Nếu không dùng được ứng dụng, hãy làm theo <a href="../delete-account/vi.html">hướng dẫn xóa tài khoản</a> để yêu cầu qua email.</p></div></details></div>
+    </div>
+  </section>
+
+  <section class="section" id="support">
+    <div class="container">
+      <div class="support rv">
+        <h2>Liên hệ</h2>
+        <a class="mail" href="mailto:existence.developer@gmail.com?subject=%5BTripCapsule%5D%20"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7l8 6 8-6"/></svg><span>Gửi email</span></a>
+        <div><p>Có câu hỏi hoặc gặp sự cố? Hãy gửi email cho chúng tôi.</p><p class="addr">existence.developer@gmail.com</p><p>Vui lòng ghi [TripCapsule] trong tiêu đề email.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="foot">
+  <div class="container">
+    <ul class="policies"><li><a href="../privacy/vi.html">Chính sách quyền riêng tư</a></li><li><a href="../terms/vi.html">Điều khoản dịch vụ</a></li><li><a href="../location/vi.html">Điều khoản dịch vụ dựa trên vị trí</a></li><li><a href="../delete-account/vi.html">Xóa tài khoản</a></li><li><a href="../terms/vi.html#sec-12">Thông tin người bán</a></li><li><a href="../tokushoho/" lang="ja">特定商取引法に基づく表記</a></li></ul>
+    <p class="langs-line" aria-label="Ngôn ngữ khác"><a href="../ko/" hreflang="ko" lang="ko">한국어</a> <a href="../en/" hreflang="en" lang="en">English</a> <a href="../ja/" hreflang="ja" lang="ja">日本語</a> <a href="../zh/" hreflang="zh-TW" lang="zh-Hant">繁體中文</a> <a href="../es/" hreflang="es" lang="es">Español</a> <span aria-current="page" lang="vi">Tiếng Việt</span></p>
+    <p class="tm" lang="en">Apple and the Apple logo are trademarks of Apple Inc. App Store is a service mark of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.</p>
+    <p class="copy">© 2026 TripCapsule</p>
+  </div>
+</footer>
+</body>
+</html>
