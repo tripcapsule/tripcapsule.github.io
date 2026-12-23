@@ -170,9 +170,14 @@
 .capsule-visual { display: flex; justify-content: center; }
 
 /* 단계 그림: 모바일은 단계마다 작은 기기가 카드 위로 올라온 모양(아래는 잘림), 데스크톱은 오른쪽 기기 하나(.stage) */
-.peek { position: relative; height: 168px; margin-top: 14px; border-radius: 18px; background: var(--well); overflow: hidden; }
-.peek .device { position: absolute; left: 50%; top: 20px; width: 248px; margin-left: -124px; transform: scale(.62); transform-origin: 50% 0; }
-@media (prefers-color-scheme: dark) { .peek { background: #111A38; box-shadow: inset 0 0 0 1px var(--line); } }
+/* 단계마다 그 단계를 가르는 부분(진행 막대 · 다시 열림 제목)만 크게 보인다. 전체 화면을 줄이면 1 · 2단계가
+   같은 홈 화면이라 구분되지 않고 글자가 읽히지 않는다 (2026-12-23 사용자 확인). 아래 끝은 바탕색으로 흐린다. */
+.peek { position: relative; height: 232px; margin-top: 14px; border-radius: 18px; background: var(--well); overflow: hidden; --peek-fade: var(--well); }
+.peek .device { position: absolute; left: 50%; top: 20px; width: 248px; margin-left: -124px; transform: scale(.9); transform-origin: 50% 0; }
+.peek .device[data-shot="08_filling"], .peek .device[data-shot="09_sealed"] { top: -160px; }
+.peek .device[data-shot="06_reopen"] { top: -150px; }
+.peek::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 40px; background: linear-gradient(transparent, var(--peek-fade)); pointer-events: none; }
+@media (prefers-color-scheme: dark) { .peek { background: #111A38; box-shadow: inset 0 0 0 1px var(--line); --peek-fade: #111A38; } }
 .stage .frame { position: absolute; inset: 0; opacity: 0; }
 .stage .frame .sk { position: absolute; inset: 0; }
 .stage[data-active="0"] .f0, .stage[data-active="1"] .f1, .stage[data-active="2"] .f2 { opacity: 1; }
