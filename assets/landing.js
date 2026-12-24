@@ -12,6 +12,7 @@
   var PLAY = "https://play.google.com/store/apps/details?id=" + PKG;
   var LANGS = ["ko", "en", "ja", "zh", "es", "vi"];
   var LANG_NAMES = { ko: "한국어", en: "English", ja: "日本語", zh: "繁體中文", es: "Español", vi: "Tiếng Việt" };
+  var LANG_LABEL = { ko: "언어", en: "Language", ja: "言語", zh: "語言", es: "Idioma", vi: "Ngôn ngữ" };
   var HTML_LANG = { ko: "ko", en: "en", ja: "ja", zh: "zh-Hant", es: "es", vi: "vi" };
   // 공식 배지 파일 (assets/badges). 직접 번역한 배지는 쓰지 않는다 (Apple 규정, 03 §3).
   var BADGE = {
@@ -139,6 +140,7 @@
 
   // 언어 전환 링크: 지금 주소의 쿼리를 그대로 두고 lang 만 바꾼다 (초대 코드 유지).
   function langNav(container, current) {
+    container.setAttribute("aria-label", LANG_LABEL[current]);
     container.textContent = "";
     LANGS.forEach(function (l, i) {
       if (i) container.appendChild(document.createTextNode(" · "));
