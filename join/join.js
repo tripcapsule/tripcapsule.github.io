@@ -142,7 +142,7 @@
   var PLAY = L.playUrl("invite");
   // Android 필터(pathPrefix=/join)로 앱을 연다. 언어 경로를 받지 못하는 옛 앱 빌드도 받도록 /join/ 으로 보낸다.
   // 패키지를 명시한 intent 는 도메인 검증과 무관하게 열리고, 앱이 없으면 Chrome 이 fallback 으로 Play 를 연다.
-  var INTENT = "intent://tripcapsule.github.io/join/" + (code ? "?code=" + code : "")
+  var INTENT = "intent://tripcapsule.app/join/" + (code ? "?code=" + code : "")
     + "#Intent;scheme=https;package=" + L.PKG
     + ";S.browser_fallback_url=" + encodeURIComponent(PLAY) + ";end";
 
