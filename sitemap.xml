@@ -4,7 +4,7 @@
   <url>
     <loc>https://tripcapsule.app/</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.app/ko/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.app/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.app/ja/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.app/zh/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.app/es/"/>
@@ -14,17 +14,7 @@
   <url>
     <loc>https://tripcapsule.app/ko/</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.app/ko/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.app/en/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.app/ja/"/>
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.app/zh/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.app/es/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://tripcapsule.app/vi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tripcapsule.app/"/>
-  </url>
-  <url>
-    <loc>https://tripcapsule.app/en/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.app/ko/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.app/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.app/ja/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.app/zh/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.app/es/"/>
@@ -34,7 +24,7 @@
   <url>
     <loc>https://tripcapsule.app/ja/</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.app/ko/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.app/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.app/ja/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.app/zh/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.app/es/"/>
@@ -44,7 +34,7 @@
   <url>
     <loc>https://tripcapsule.app/zh/</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.app/ko/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.app/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.app/ja/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.app/zh/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.app/es/"/>
@@ -54,7 +44,7 @@
   <url>
     <loc>https://tripcapsule.app/es/</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.app/ko/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.app/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.app/ja/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.app/zh/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.app/es/"/>
@@ -64,7 +54,7 @@
   <url>
     <loc>https://tripcapsule.app/vi/</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://tripcapsule.app/ko/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tripcapsule.app/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://tripcapsule.app/ja/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://tripcapsule.app/zh/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tripcapsule.app/es/"/>
